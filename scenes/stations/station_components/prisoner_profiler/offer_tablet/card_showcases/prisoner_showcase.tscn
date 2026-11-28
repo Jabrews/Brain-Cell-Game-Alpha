@@ -141,6 +141,9 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_cnell"]
+load_path = "res://.godot/imported/media_control_start.png-e5420cacde305290626199b3bb0d6161.ctex"
+
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_qa1qv"]
 shader = ExtResource("27_qls8a")
 shader_parameter/hologram_enabled = true
@@ -511,8 +514,12 @@ animations = [{
 }]
 
 [node name="PrisonerShowcase" type="Control" unique_id=1584234701]
+custom_minimum_size = Vector2(1216, 392)
 layout_mode = 3
-anchors_preset = 0
+anchor_right = 0.95000005
+anchor_bottom = 0.544
+offset_right = -1216.0
+offset_bottom = -391.68002
 script = ExtResource("1_272ed")
 
 [node name="ToggleFocus" type="Node" parent="." unique_id=1416517857]
@@ -560,22 +567,44 @@ script = ExtResource("13_utfnr")
 script = ExtResource("14_m1u7o")
 
 [node name="BG" type="ColorRect" parent="." unique_id=1196740860]
-layout_mode = 0
-offset_right = 1216.0
-offset_bottom = 392.0
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 color = Color(0.21568628, 0.007843138, 0, 1)
 
-[node name="Alterations" type="Control" parent="." unique_id=1807685428]
+[node name="Footer" type="ColorRect" parent="." unique_id=1559449774]
+custom_minimum_size = Vector2(0, 8)
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+color = Color(0.14117648, 0.007843138, 0, 1)
+
+[node name="Content" type="HBoxContainer" parent="." unique_id=263101525]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="Alterations" type="Control" parent="Content" unique_id=1807685428]
+custom_minimum_size = Vector2(384, 392)
+layout_mode = 2
+
+[node name="Background" type="Control" parent="Content/Alterations" unique_id=489784051]
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="Background" type="Control" parent="Alterations" unique_id=489784051]
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-
-[node name="PortraitBG" type="ColorRect" parent="Alterations/Background" unique_id=703042028]
+[node name="PortraitBG" type="ColorRect" parent="Content/Alterations/Background" unique_id=703042028]
 layout_mode = 0
 offset_left = 16.0
 offset_top = 16.0
@@ -583,15 +612,16 @@ offset_right = 368.0
 offset_bottom = 224.0
 color = Color(0.11, 0.0055000014, 0, 1)
 
-[node name="BodyBG" type="ColorRect" parent="Alterations/Background" unique_id=1833077232]
+[node name="BodyBG" type="ColorRect" parent="Content/Alterations/Background" unique_id=1833077232]
 layout_mode = 0
 offset_left = 16.0
 offset_top = 208.0
 offset_right = 368.0
 offset_bottom = 376.0
 color = Color(0.072342776, 0.0021118945, 0, 1)
+metadata/_edit_use_anchors_ = true
 
-[node name="BodyBG2" type="ColorRect" parent="Alterations/Background" unique_id=1224812119]
+[node name="BodyBG2" type="ColorRect" parent="Content/Alterations/Background" unique_id=1224812119]
 layout_mode = 0
 offset_left = 16.0
 offset_top = 16.0
@@ -599,7 +629,7 @@ offset_right = 24.0
 offset_bottom = 224.0
 color = Color(0.072342776, 0.0021118945, 0, 1)
 
-[node name="BodyBG3" type="ColorRect" parent="Alterations/Background" unique_id=217593292]
+[node name="BodyBG3" type="ColorRect" parent="Content/Alterations/Background" unique_id=217593292]
 layout_mode = 0
 offset_left = 24.0
 offset_top = 16.0
@@ -607,7 +637,7 @@ offset_right = 360.0
 offset_bottom = 24.0
 color = Color(0.072342776, 0.0021118945, 0, 1)
 
-[node name="BodyBG4" type="ColorRect" parent="Alterations/Background" unique_id=2038339196]
+[node name="BodyBG4" type="ColorRect" parent="Content/Alterations/Background" unique_id=2038339196]
 layout_mode = 0
 offset_left = 360.0
 offset_top = 24.0
@@ -615,18 +645,18 @@ offset_right = 368.0
 offset_bottom = 224.0
 color = Color(0.072342776, 0.0021118945, 0, 1)
 
-[node name="None" type="Control" parent="Alterations" unique_id=2043173872]
+[node name="None" type="Control" parent="Content/Alterations" unique_id=2043173872]
 visible = false
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="Portrait" type="Control" parent="Alterations/None" unique_id=2065996474]
+[node name="Portrait" type="Control" parent="Content/Alterations/None" unique_id=2065996474]
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="PortraitBG" type="TextureRect" parent="Alterations/None/Portrait" unique_id=858968490]
+[node name="PortraitBG" type="TextureRect" parent="Content/Alterations/None/Portrait" unique_id=858968490]
 modulate = Color(1, 1, 1, 0.24313726)
 texture_filter = 1
 material = SubResource("ShaderMaterial_voe6u")
@@ -638,12 +668,12 @@ offset_bottom = 211.0
 texture = ExtResource("36_voe6u")
 expand_mode = 1
 
-[node name="Body" type="Control" parent="Alterations/None" unique_id=1098451811]
+[node name="Body" type="Control" parent="Content/Alterations/None" unique_id=1098451811]
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="DeathRatePercantLabel" type="Label" parent="Alterations/None/Body" unique_id=86932227]
+[node name="DeathRatePercantLabel" type="Label" parent="Content/Alterations/None/Body" unique_id=86932227]
 texture_filter = 1
 layout_mode = 0
 offset_left = 24.0
@@ -659,18 +689,18 @@ Detected"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Exsplosive" type="Control" parent="Alterations" unique_id=378478302]
+[node name="Exsplosive" type="Control" parent="Content/Alterations" unique_id=378478302]
 visible = false
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="Portrait" type="Control" parent="Alterations/Exsplosive" unique_id=554527906]
+[node name="Portrait" type="Control" parent="Content/Alterations/Exsplosive" unique_id=554527906]
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="PortraitBG" type="AnimatedSprite2D" parent="Alterations/Exsplosive/Portrait" unique_id=2015325229]
+[node name="PortraitBG" type="AnimatedSprite2D" parent="Content/Alterations/Exsplosive/Portrait" unique_id=2015325229]
 texture_filter = 1
 position = Vector2(192, 115)
 scale = Vector2(1, 0.93)
@@ -678,18 +708,18 @@ sprite_frames = SubResource("SpriteFrames_ixuf4")
 autoplay = "default"
 frame_progress = 0.25369337
 
-[node name="Body" type="Control" parent="Alterations/Exsplosive" unique_id=938444762]
+[node name="Body" type="Control" parent="Content/Alterations/Exsplosive" unique_id=938444762]
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="Header" type="Control" parent="Alterations/Exsplosive/Body" unique_id=303136741]
+[node name="Header" type="Control" parent="Content/Alterations/Exsplosive/Body" unique_id=303136741]
 anchors_preset = 0
 offset_top = -24.0
 offset_right = 40.0
 offset_bottom = 16.0
 
-[node name="DeathRatePercantLabel" type="Label" parent="Alterations/Exsplosive/Body/Header" unique_id=28288501]
+[node name="DeathRatePercantLabel" type="Label" parent="Content/Alterations/Exsplosive/Body/Header" unique_id=28288501]
 texture_filter = 1
 layout_mode = 0
 offset_left = 24.0
@@ -704,7 +734,7 @@ text = "Exsplosive Mutation"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="ExsplosiveTextureRect" type="TextureRect" parent="Alterations/Exsplosive/Body/Header" unique_id=555862719]
+[node name="ExsplosiveTextureRect" type="TextureRect" parent="Content/Alterations/Exsplosive/Body/Header" unique_id=555862719]
 texture_filter = 1
 layout_mode = 0
 offset_left = 199.0
@@ -714,7 +744,7 @@ offset_bottom = 261.0
 mouse_filter = 2
 texture = ExtResource("17_8m6y6")
 
-[node name="DeathRatePercantLabel" type="Label" parent="Alterations/Exsplosive/Body" unique_id=741460534]
+[node name="DeathRatePercantLabel" type="Label" parent="Content/Alterations/Exsplosive/Body" unique_id=741460534]
 texture_filter = 1
 layout_mode = 0
 offset_left = 24.0
@@ -732,7 +762,7 @@ after a miniute.
 
 "
 
-[node name="Notes" type="Label" parent="Alterations/Exsplosive/Body" unique_id=2085825291]
+[node name="Notes" type="Label" parent="Content/Alterations/Exsplosive/Body" unique_id=2085825291]
 texture_filter = 1
 layout_mode = 0
 offset_left = 24.0
@@ -745,7 +775,139 @@ theme_override_font_sizes/font_size = 16
 text = "- mutation does not spread via breeding. 
 - can still used on goal"
 
+[node name="MiddleSection" type="VBoxContainer" parent="Content" unique_id=1312438881]
+custom_minimum_size = Vector2(448, 392)
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="PrisGenerator" type="VBoxContainer" parent="Content/MiddleSection" unique_id=473015536]
+custom_minimum_size = Vector2(448, 272)
+layout_mode = 2
+
+[node name="GeneratorHeader" type="Control" parent="Content/MiddleSection/PrisGenerator" unique_id=1655230464]
+custom_minimum_size = Vector2(448, 32)
+layout_mode = 2
+
+[node name="HeaderBG2" type="ColorRect" parent="Content/MiddleSection/PrisGenerator/GeneratorHeader" unique_id=1918967924]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.34, 0.0408, 0.0408, 1)
+
+[node name="Content" type="HBoxContainer" parent="Content/MiddleSection/PrisGenerator/GeneratorHeader" unique_id=40118536]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HeaderLabel" type="Label" parent="Content/MiddleSection/PrisGenerator/GeneratorHeader/Content" unique_id=369571590]
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_5m33n")
+theme_override_font_sizes/font_size = 20
+text = " Example Cell Generator"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PlaybackBtnParent" type="Control" parent="Content/MiddleSection/PrisGenerator/GeneratorHeader/Content" unique_id=174930443]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="PlaybackBtn" type="Control" parent="Content/MiddleSection/PrisGenerator/GeneratorHeader/Content/PlaybackBtnParent" unique_id=404372614]
+custom_minimum_size = Vector2(22, 22)
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -32.0
+offset_top = -16.0
+offset_bottom = 16.0
+grow_horizontal = 0
+grow_vertical = 2
+script = ExtResource("18_cpxox")
+
+[node name="HoverRect" type="ColorRect" parent="Content/MiddleSection/PrisGenerator/GeneratorHeader/Content/PlaybackBtnParent/PlaybackBtn" unique_id=251486276]
+visible = false
+texture_filter = 1
+custom_minimum_size = Vector2(22, 23)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.094000004
+anchor_top = 0.094000004
+anchor_right = 0.89400005
+anchor_bottom = 0.93700004
+offset_left = -0.008000374
+offset_top = -0.008000135
+offset_right = 6.3919983
+offset_bottom = 6.765995
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.8, 0.8)
+mouse_filter = 2
+
+[node name="BG" type="ColorRect" parent="Content/MiddleSection/PrisGenerator/GeneratorHeader/Content/PlaybackBtnParent/PlaybackBtn" unique_id=1503041208]
+custom_minimum_size = Vector2(22, 23)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -11.0
+offset_top = -11.5
+offset_right = 11.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.14117648, 0.007843138, 0, 1)
+
+[node name="BtnTextureRect" type="TextureRect" parent="Content/MiddleSection/PrisGenerator/GeneratorHeader/Content/PlaybackBtnParent/PlaybackBtn" unique_id=1386632075]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.21825
+anchor_top = 0.2495
+anchor_right = 0.76512504
+anchor_bottom = 0.75025004
+offset_left = 0.015999794
+offset_top = 0.015999794
+offset_right = 5.015999
+offset_bottom = 5.241995
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.8, 0.8)
+mouse_filter = 0
+texture = SubResource("CompressedTexture2D_cnell")
+expand_mode = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="AdvanceLightSprite" type="TextureRect" parent="Content/MiddleSection/PrisGenerator/GeneratorHeader/Content" unique_id=404918143]
+texture_filter = 1
+layout_mode = 2
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Content/MiddleSection/PrisGenerator/GeneratorHeader/Content/AdvanceLightSprite" unique_id=158119699]
+
+[node name="Generator" type="Control" parent="Content/MiddleSection/PrisGenerator" unique_id=362454000]
+custom_minimum_size = Vector2(448, 240)
+layout_mode = 2
+
+[node name="DefectRateDisplay" type="Control" parent="Content/MiddleSection" unique_id=2036342688]
+custom_minimum_size = Vector2(448, 112)
+layout_mode = 2
+
+[node name="RightSection" type="VBoxContainer" parent="Content" unique_id=349129237]
+custom_minimum_size = Vector2(384, 392)
+layout_mode = 2
+
 [node name="PrisPicks" type="Control" parent="." unique_id=2123468993]
+visible = false
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
@@ -861,6 +1023,7 @@ position = Vector2(1157, 97)
 texture = ExtResource("29_qls8a")
 
 [node name="PropertyInfo" type="Control" parent="." unique_id=32122734]
+visible = false
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
@@ -1196,6 +1359,7 @@ theme_override_font_sizes/font_size = 18
 text = "Not implented yet..."
 
 [node name="PrisGenerator" type="Control" parent="." unique_id=1335643188]
+visible = false
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
@@ -1588,6 +1752,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="DefectRateDisplay" type="Control" parent="." unique_id=1373679382]
+visible = false
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
@@ -2004,9 +2169,10 @@ theme_override_font_sizes/font_size = 18
 text = "50%"
 vertical_alignment = 1
 
-[node name="Footer" type="ColorRect" parent="." unique_id=1559449774]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1998814998]
+visible = false
 layout_mode = 0
-offset_top = 384.0
-offset_right = 1216.0
-offset_bottom = 392.0
-color = Color(0.14117648, 0.007843138, 0, 1)
+offset_left = 384.0
+offset_top = 32.0
+offset_right = 832.0
+offset_bottom = 272.0

@@ -1371,6 +1371,6 @@ cell_container_parent_node = NodePath("../Charcters/ContainerParentNode")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.32171333, 4.5242586, -2.53328)
 
 [editable path="Stations/PrisonerStations/PrisonerProfiler"]
-[editable path="Stations/PrisonerStations/PrisonerProfiler/OfferUi/OfferBody/PreviewCardsHover/PreviewCardHover1"]
-[editable path="Stations/PrisonerStations/PrisonerProfiler/OfferUi/OfferBody/PreviewCardsHover/PreviewCardHover2"]
-[editable path="Stations/PrisonerStations/PrisonerProfiler/OfferUi/OfferBody/PreviewCardsHover/PreviewCardHover3"]
+[editable path="Stations/PrisonerStations/PrisonerProfiler/OfferUi/Content/OfferBody/CardsParent/PreviewCardsHover/CardHBox/PreviewCardHover1"]
+[editable path="Stations/PrisonerStations/PrisonerProfiler/OfferUi/Content/OfferBody/CardsParent/PreviewCardsHover/CardHBox/PreviewCardHover2"]
+[editable path="Stations/PrisonerStations/PrisonerProfiler/OfferUi/Content/OfferBody/CardsParent/PreviewCardsHover/CardHBox/PreviewCardHover3"]

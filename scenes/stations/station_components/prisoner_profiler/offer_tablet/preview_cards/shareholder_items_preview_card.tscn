@@ -25,93 +25,83 @@ shader_parameter/scanline_strength = 0.0
 shader_parameter/scanline_density = 1.0
 shader_parameter/hologram_tint = Color(0.7, 0.9, 1, 1)
 
-[node name="ShareholderItemsPreviewCard" type="Control" unique_id=2079612904]
+[node name="ShareholderItemsPreviewCard" type="AspectRatioContainer" unique_id=1150880790]
 process_mode = 3
-layout_mode = 3
-anchors_preset = 0
+custom_minimum_size = Vector2(270, 180)
+anchors_preset = -1
+anchor_right = 0.21100001
+anchor_bottom = 0.25
+offset_right = -48.080017
+offset_bottom = -99.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
 mouse_filter = 2
+ratio = 1.6
 script = ExtResource("1_sgpgh")
+metadata/_edit_use_anchors_ = true
 
 [node name="CardBg2" type="ColorRect" parent="." unique_id=1684709569]
 material = SubResource("ShaderMaterial_bkmuf")
-layout_mode = 0
-offset_right = 264.0
-offset_bottom = 184.0
+layout_mode = 2
 mouse_filter = 2
 color = Color(0.28, 0, 0.0140000535, 1)
 
-[node name="CardHeader" type="Control" parent="." unique_id=1990681385]
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
+[node name="Content" type="VBoxContainer" parent="." unique_id=232639406]
+layout_mode = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="CardHeader" type="Control" parent="Content" unique_id=1990681385]
+custom_minimum_size = Vector2(264, 30)
+layout_mode = 2
 mouse_filter = 2
 
-[node name="CardBg" type="ColorRect" parent="CardHeader" unique_id=1273815431]
-layout_mode = 0
-offset_right = 264.0
-offset_bottom = 24.0
+[node name="CardBg" type="ColorRect" parent="Content/CardHeader" unique_id=1273815431]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 mouse_filter = 2
 color = Color(0.14901961, 0, 0.007843138, 1)
 
-[node name="CardType" type="Label" parent="CardHeader" unique_id=155937491]
+[node name="CardType" type="Label" parent="Content/CardHeader" unique_id=155937491]
 texture_filter = 1
-layout_mode = 0
-offset_left = 5.0
-offset_top = 1.0
-offset_right = 189.0
-offset_bottom = 25.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.02962963
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("2_5ql3v")
-theme_override_font_sizes/font_size = 12
+theme_override_font_sizes/font_size = 16
 text = "Item Request"
 vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
 
-[node name="ItemsPossible" type="Control" parent="." unique_id=243535715]
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-mouse_filter = 2
-script = ExtResource("3_ls1ad")
+[node name="MarginContainer" type="CenterContainer" parent="Content" unique_id=1642740804]
+layout_mode = 2
+size_flags_vertical = 3
 
-[node name="BG" type="ColorRect" parent="ItemsPossible" unique_id=1707559946]
-material = SubResource("ShaderMaterial_25l4v")
-layout_mode = 0
-offset_left = 136.0
-offset_top = 29.0
-offset_right = 259.0
-offset_bottom = 137.0
-mouse_filter = 2
-color = Color(0.5121864, 0.09364457, 0.07563921, 1)
+[node name="Body" type="VBoxContainer" parent="Content/MarginContainer" unique_id=795941455]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 0
+alignment = 1
 
-[node name="OldItemPossibleRect" type="TextureRect" parent="ItemsPossible" unique_id=1801562267]
+[node name="TopHBox" type="HBoxContainer" parent="Content/MarginContainer/Body" unique_id=1244189576]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="BodyLabel" type="Label" parent="Content/MarginContainer/Body/TopHBox" unique_id=174252498]
 texture_filter = 1
-layout_mode = 0
-offset_left = 138.0
-offset_top = 31.0
-offset_right = 257.0
-offset_bottom = 134.0
-mouse_filter = 2
-texture = ExtResource("3_5ql3v")
-expand_mode = 1
-
-[node name="NewItemPossibleRect" type="TextureRect" parent="ItemsPossible" unique_id=95625323]
-texture_filter = 1
-layout_mode = 0
-offset_left = 138.0
-offset_top = 32.0
-offset_right = 257.0
-offset_bottom = 135.0
-mouse_filter = 2
-texture = ExtResource("3_5ql3v")
-expand_mode = 1
-
-[node name="BodyLabel" type="Label" parent="." unique_id=174252498]
-texture_filter = 1
-layout_mode = 0
-offset_left = 9.0
-offset_top = 25.0
-offset_right = 254.0
-offset_bottom = 136.0
+layout_mode = 2
+size_flags_vertical = 1
 theme_override_constants/line_spacing = 3
 theme_override_fonts/font = ExtResource("4_bkmuf")
 theme_override_font_sizes/font_size = 22
@@ -120,13 +110,45 @@ random piece
 of labware"
 vertical_alignment = 1
 
-[node name="BodyLabel2" type="Label" parent="." unique_id=1067421450]
+[node name="ItemsPossible" type="AspectRatioContainer" parent="Content/MarginContainer/Body/TopHBox" unique_id=1958555212]
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 2
+mouse_filter = 2
+ratio = 1.1
+script = ExtResource("3_ls1ad")
+
+[node name="BG" type="ColorRect" parent="Content/MarginContainer/Body/TopHBox/ItemsPossible" unique_id=1707559946]
+material = SubResource("ShaderMaterial_25l4v")
+custom_minimum_size = Vector2(123, 108)
+layout_mode = 2
+mouse_filter = 2
+color = Color(0.5121864, 0.09364457, 0.07563921, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="Content/MarginContainer/Body/TopHBox/ItemsPossible" unique_id=362190691]
+layout_mode = 2
+theme_override_constants/margin_left = 3
+theme_override_constants/margin_top = 3
+theme_override_constants/margin_right = 3
+theme_override_constants/margin_bottom = 3
+
+[node name="OldItemPossibleRect" type="TextureRect" parent="Content/MarginContainer/Body/TopHBox/ItemsPossible/MarginContainer" unique_id=1801562267]
 texture_filter = 1
-layout_mode = 0
-offset_left = 4.0
-offset_top = 104.0
-offset_right = 259.0
-offset_bottom = 215.0
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("3_5ql3v")
+expand_mode = 1
+
+[node name="NewItemPossibleRect" type="TextureRect" parent="Content/MarginContainer/Body/TopHBox/ItemsPossible/MarginContainer" unique_id=95625323]
+texture_filter = 1
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("3_5ql3v")
+expand_mode = 1
+
+[node name="BodyLabel2" type="Label" parent="Content/MarginContainer/Body" unique_id=1067421450]
+texture_filter = 1
+layout_mode = 2
+size_flags_vertical = 2
 theme_override_colors/font_color = Color(0.73, 0, 0, 1)
 theme_override_constants/line_spacing = -3
 theme_override_fonts/font = ExtResource("4_bkmuf")
