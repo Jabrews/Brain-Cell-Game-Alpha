@@ -1858,6 +1858,7 @@ grow_vertical = 2
 color = Color(0.14, 0.0070000016, 0, 1)
 
 [node name="HintSelectCardLabel" type="Label" parent="OfferUi/Content/OfferBody/CardShowcase" unique_id=1025858822]
+visible = false
 texture_filter = 1
 layout_mode = 1
 anchors_preset = 15
@@ -1879,13 +1880,13 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+metadata/_edit_use_anchors_ = true
 
 [node name="PrisonerShowcase" parent="OfferUi/Content/OfferBody/CardShowcase/CardShowcaseParent" unique_id=1584234701 instance=ExtResource("59_0qsgs")]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_right = 0.0
 offset_bottom = 0.0
 grow_horizontal = 2
 grow_vertical = 2

@@ -1061,6 +1061,15 @@ transform = Transform3D(-1, -4.2342023e-09, 3.0703415e-08, 3.856705e-09, 0.96592
 [node name="ShareholderItemCamera" parent="Stations/PrisonerStations/PrisonerProfiler/Logic/OfferPickedCinnamatic/ShareholderItemCinnamatic" parent_id_path=PackedInt32Array(267444250, 1501779628) index="0" unique_id=1786409267]
 transform = Transform3D(-0.36379105, 0.24108496, -0.8997412, -1.1053414e-08, 0.9659259, 0.2588191, 0.93148065, 0.09415608, -0.35139516, -15, -0.3000002, 6)
 
+[node name="PrisonerShowcase" parent="Stations/PrisonerStations/PrisonerProfiler/OfferUi/Content/OfferBody/CardShowcase/CardShowcaseParent" parent_id_path=PackedInt32Array(267444250, 1822885257) index="0" unique_id=1584234701]
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_right = 1216.0
+offset_bottom = 392.0
+grow_horizontal = 1
+grow_vertical = 1
+
 [node name="ContainerStations" type="Node" parent="Stations" unique_id=1050254963]
 
 [node name="CellTrashCan" parent="Stations/ContainerStations" unique_id=995289130 instance=ExtResource("9_kb5nk")]
