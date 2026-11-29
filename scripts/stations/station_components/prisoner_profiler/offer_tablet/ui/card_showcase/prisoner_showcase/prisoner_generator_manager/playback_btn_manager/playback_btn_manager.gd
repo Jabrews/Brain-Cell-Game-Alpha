@@ -1,7 +1,7 @@
 extends Node
 
 # btn ui components
-@onready var btn_texture_rect : TextureRect = $"../../PrisGenerator/Header/PlaybackBtn/BtnTextureRect"
+@onready var btn_texture_rect : TextureRect = $"../../Content/MiddleSection/PrisGenerator/GeneratorHeader/Content/PlaybackBtnParent/PlaybackBtn/BtnTextureRect"
 # textures
 @onready var play_texture: Texture = preload("res://models/prisoner_profiler/prisoner_showcase/pris_generator/media_control_start.png")
 @onready var pause_texture: Texture = preload("res://models/prisoner_profiler/prisoner_showcase/pris_generator/media_control_stop.png")

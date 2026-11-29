@@ -72,10 +72,6 @@
 [ext_resource type="PackedScene" uid="uid://dfss4n5s3e6en" path="res://scenes/stations/station_components/prisoner_profiler/offer_tablet/preview_cards/preview_card_hover.tscn" id="49_k1kr7"]
 [ext_resource type="AudioStream" uid="uid://dbaej2s5c18da" path="res://sounds/prisoner_profiler/tablet_start.mp3" id="50_cyrsn"]
 [ext_resource type="Script" uid="uid://dl0diaqhemq3n" path="res://scripts/stations/station_components/prisoner_profiler/offer_tablet/btns/confirm_btn.gd" id="52_lixm1"]
-[ext_resource type="Script" uid="uid://hi6w361jko8o" path="res://scripts/stations/station_components/prisoner_profiler/offer_tablet/ui/last_turn_parent.gd" id="58_cc40q"]
-[ext_resource type="PackedScene" uid="uid://ucv4wxbydx5d" path="res://scenes/stations/station_components/prisoner_profiler/offer_tablet/card_showcases/prisoner_showcase.tscn" id="59_0qsgs"]
-[ext_resource type="PackedScene" uid="uid://dxwwhv2ygnjwl" path="res://scenes/stations/station_components/prisoner_profiler/offer_tablet/preview_cards/prisoner_preview_card.tscn" id="60_sbjes"]
-[ext_resource type="PackedScene" uid="uid://b2k2i2i0qiau" path="res://scenes/stations/station_components/prisoner_profiler/offer_tablet/preview_cards/shareholder_items_preview_card.tscn" id="61_7hdpo"]
 [ext_resource type="AudioStream" uid="uid://bul2284wbswgl" path="res://sounds/prisoner_profiler/unreachable_alert.mp3" id="66_eyfig"]
 [ext_resource type="AudioStream" uid="uid://ch0k8plparho1" path="res://sounds/prisoner_profiler/tablet_ui/tablet_select.mp3" id="75_ambyn"]
 [ext_resource type="AudioStream" uid="uid://b8sg4xwjoxqpo" path="res://sounds/prisoner_profiler/tablet_ui/ui_enter.mp3" id="75_itusp"]
@@ -1646,6 +1642,7 @@ custom_minimum_size = Vector2(224, 27)
 layout_mode = 2
 
 [node name="DefaultTurn" type="Control" parent="OfferUi/Content/ExitHeader/ContentHBox/TurnsLeftDisplay" unique_id=1231255838]
+visible = false
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -1722,7 +1719,6 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("58_cc40q")
 
 [node name="ColorRect2" type="ColorRect" parent="OfferUi/Content/ExitHeader/ContentHBox/TurnsLeftDisplay/LastTurn" unique_id=208247613]
 layout_mode = 1
@@ -1751,6 +1747,7 @@ vertical_alignment = 1
 [node name="ExitBtnContainer" type="Control" parent="OfferUi/Content/ExitHeader/ContentHBox" unique_id=293494781]
 layout_mode = 2
 size_flags_horizontal = 3
+mouse_filter = 2
 
 [node name="ExitBtn" type="AspectRatioContainer" parent="OfferUi/Content/ExitHeader/ContentHBox/ExitBtnContainer" unique_id=2105677476]
 custom_minimum_size = Vector2(72, 32)
@@ -1765,12 +1762,15 @@ offset_top = -16.0
 offset_bottom = 16.0
 grow_horizontal = 0
 grow_vertical = 2
+pivot_offset_ratio = Vector2(0.5, 0.5)
 size_flags_horizontal = 3
+mouse_filter = 0
 ratio = 2.14
 script = ExtResource("42_2u1cg")
 
 [node name="BG" type="ColorRect" parent="OfferUi/Content/ExitHeader/ContentHBox/ExitBtnContainer/ExitBtn" unique_id=91470871]
 layout_mode = 2
+mouse_filter = 2
 
 [node name="ExitLabel" type="Label" parent="OfferUi/Content/ExitHeader/ContentHBox/ExitBtnContainer/ExitBtn" unique_id=963600555]
 texture_filter = 1
@@ -1783,9 +1783,11 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="HintParent" type="Control" parent="OfferUi/Content/ExitHeader/ContentHBox/ExitBtnContainer/ExitBtn" unique_id=760351972]
+visible = false
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 8
+mouse_filter = 2
 
 [node name="Hint" type="Control" parent="OfferUi/Content/ExitHeader/ContentHBox/ExitBtnContainer/ExitBtn/HintParent" unique_id=1088415817]
 z_index = 1
@@ -1882,15 +1884,6 @@ grow_horizontal = 2
 grow_vertical = 2
 metadata/_edit_use_anchors_ = true
 
-[node name="PrisonerShowcase" parent="OfferUi/Content/OfferBody/CardShowcase/CardShowcaseParent" unique_id=1584234701 instance=ExtResource("59_0qsgs")]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_bottom = 0.0
-grow_horizontal = 2
-grow_vertical = 2
-
 [node name="CardsParent" type="Control" parent="OfferUi/Content/OfferBody" unique_id=1054080473]
 custom_minimum_size = Vector2(0, 208)
 layout_mode = 2
@@ -1912,6 +1905,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
 metadata/_edit_use_anchors_ = true
 
 [node name="CardHBox" type="HBoxContainer" parent="OfferUi/Content/OfferBody/CardsParent/PreviewCardsHover" unique_id=108316952]
@@ -1923,6 +1917,7 @@ anchor_right = 0.9868421
 anchor_bottom = 0.96153843
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
 theme_override_constants/separation = 15
 alignment = 1
 metadata/_edit_use_anchors_ = true
@@ -1948,6 +1943,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
 metadata/_edit_use_anchors_ = true
 
 [node name="CardHBox" type="HBoxContainer" parent="OfferUi/Content/OfferBody/CardsParent/PreviewCards" unique_id=2046593345]
@@ -1959,18 +1955,10 @@ anchor_right = 0.9868421
 anchor_bottom = 0.96153843
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
 theme_override_constants/separation = 15
 alignment = 1
 metadata/_edit_use_anchors_ = true
-
-[node name="PrisonerPreviewCard" parent="OfferUi/Content/OfferBody/CardsParent/PreviewCards/CardHBox" unique_id=2089330 instance=ExtResource("60_sbjes")]
-layout_mode = 2
-
-[node name="PrisonerPreviewCard2" parent="OfferUi/Content/OfferBody/CardsParent/PreviewCards/CardHBox" unique_id=1618195579 instance=ExtResource("60_sbjes")]
-layout_mode = 2
-
-[node name="ShareholderItemsPreviewCard" parent="OfferUi/Content/OfferBody/CardsParent/PreviewCards/CardHBox" unique_id=1150880790 instance=ExtResource("61_7hdpo")]
-layout_mode = 2
 
 [node name="ConfirmFooter" type="Control" parent="OfferUi/Content" unique_id=1184043526]
 custom_minimum_size = Vector2(1216, 48)

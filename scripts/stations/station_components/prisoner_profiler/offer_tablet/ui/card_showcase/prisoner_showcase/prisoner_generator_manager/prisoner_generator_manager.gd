@@ -1,8 +1,8 @@
 extends Node
 
 # visual components
-@onready var loading_parent : Control = $"../PrisGenerator/Loading"
-@onready var prisoner_example_parent : Control = $"../PrisGenerator/PrisonerExample"
+@onready var loading_parent : Control = $"../Content/MiddleSection/PrisGenerator/Generator/Loading"
+@onready var prisoner_example_parent : Control = $"../Content/MiddleSection/PrisGenerator/Generator/PrisonerExample"
 # component controllers / helpers (hacky! idc)
 @onready var display_prisoner_example : Node = $ComponentControllers/DisplayPrisonerExample
 @onready var advance_light_controller : Node = $ComponentControllers/AdvanceLightController

@@ -1,10 +1,9 @@
 extends Node
 
 # Components
-@onready var handle_preview_card_selected: Node = $"../../../../Logic/OfferTablet/HandlePreviewCardSelected"
+@onready var handle_preview_card_selected: Node = $"../../../../../../../Logic/OfferTablet/HandlePreviewCardSelected"
 @onready var hover_border_rect: ColorRect = $HoverBorder
 @onready var select_border_rect: ColorRect = $SelectBorder
-@onready var detect_area: ColorRect = $DetectArea
 
 @export var corrisponding_card_index: int = 0
 @export_range(0.05, 2.0) var selected_flash_speed: float = 0.4
@@ -17,10 +16,10 @@ var selected_border_flash_tween: Tween
 
 
 func _ready() -> void:
-	detect_area.connect("mouse_entered", _handle_mouse_entered)
-	detect_area.connect("mouse_exited", _handle_mouse_exited)
-	detect_area.connect("focus_entered", _handle_mouse_entered)
-	detect_area.connect("focus_exited", _handle_mouse_exited)
+	connect("mouse_entered", _handle_mouse_entered)
+	connect("mouse_exited", _handle_mouse_exited)
+	connect("focus_entered", _handle_mouse_entered)
+	connect("focus_exited", _handle_mouse_exited)
 
 
 func _process(_delta: float) -> void:
@@ -30,6 +29,8 @@ func _process(_delta: float) -> void:
 
 
 func _handle_mouse_entered() -> void:
+	
+	
 	hovered = true
 
 	if border_state == "selected":
@@ -41,6 +42,8 @@ func _handle_mouse_entered() -> void:
 
 
 func _handle_mouse_exited() -> void:
+	
+	
 	hovered = false
 	hover_border_rect.visible = false
 	_stop_selected_border_flash()

@@ -1,9 +1,9 @@
 extends Node
 
 # Parent components
-@onready var parent_alteration: Control = $"../Alterations"
-@onready var no_alterations_found_parent: Control = $"../Alterations/NoAlterationsFound"
-@onready var explosive_parent: Control = $"../Alterations/Exsplosive"
+@onready var parent_alteration: Control =$"../Content/Body/OtherInfoParent/OtherInfo/Alterations"
+@onready var no_alterations_found_parent: Control =$"../Content/Body/OtherInfoParent/OtherInfo/Alterations/NoAlterationsFound"
+@onready var explosive_parent: Control = $"../Content/Body/OtherInfoParent/OtherInfo/Alterations/Exsplosive"
 # compoennt
 @onready var parent_card_bg : ColorRect = $"../CardBg"
 
@@ -33,43 +33,7 @@ func _display(prisoner_card: PrisonerOfferCard) -> void:
 		_:
 			no_alterations_found_parent.visible = true
 
-	_toggle_parent_float_tween(alteration_found)
 	_toggle_preview_card_shimmer(alteration_found)
-
-
-func _toggle_parent_float_tween(toggle_value: bool) -> void:
-	if alteration_parent_float_tween:
-		alteration_parent_float_tween.kill()
-		alteration_parent_float_tween = null
-
-	parent_alteration.position.y = alteration_parent_org_pos_y
-
-	if not toggle_value:
-		return
-
-	alteration_parent_float_tween = create_tween()
-	alteration_parent_float_tween.set_loops()
-	alteration_parent_float_tween.set_trans(Tween.TRANS_SINE)
-	alteration_parent_float_tween.set_ease(Tween.EASE_IN_OUT)
-
-	alteration_parent_float_tween.tween_property(
-		parent_alteration,
-		"position:y",
-		alteration_parent_org_pos_y + 2.0,
-		0.5
-	)
-	alteration_parent_float_tween.tween_property(
-		parent_alteration,
-		"position:y",
-		alteration_parent_org_pos_y - 2.0,
-		1.0
-	)
-	alteration_parent_float_tween.tween_property(
-		parent_alteration,
-		"position:y",
-		alteration_parent_org_pos_y,
-		0.5
-	)
 
 func _toggle_preview_card_shimmer(toggle_value : bool) : 
 	

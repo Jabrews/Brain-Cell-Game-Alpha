@@ -1,18 +1,18 @@
 extends Node
 
 # stats
-@onready var stat_bars : Array[Sprite2D] = [
-	$"../StatDisplay/Strength/Bar", $"../StatDisplay/Intelligence/Bar", $"../StatDisplay/Community/Bar"
+@onready var stat_bars : Array[TextureRect] = [
+	$"../Content/Body/StatDisplay/Stats/Strength/Bar", $"../Content/Body/StatDisplay/Stats/Intelligence/Bar", $"../Content/Body/StatDisplay/Stats/Community/Bar"
 ]
 @onready var disabled_parents : Array[Control] = [
-	$"../StatDisplay/Strength/Disabled", $"../StatDisplay/Intelligence/Disabled", $"../StatDisplay/Community/Disabled"
+	$"../Content/Body/StatDisplay/Stats/Strength/Disabled", $"../Content/Body/StatDisplay/Stats/Intelligence/Disabled", $"../Content/Body/StatDisplay/Stats/Community/Disabled"
 ]
 # labels / properties
-@onready var defect_rate_label : Label = $"../DefectRate/DefectRatePercantLabel"
+@onready var defect_rate_label : Label = $"../Content/Body/OtherInfoParent/OtherInfo/DefectRateParent/DefectRate/DefectRatePercantLabel"
 
 
 func _ready() -> void:
-	for stat_bar : Sprite2D in stat_bars : 
+	for stat_bar : TextureRect in stat_bars : 
 		stat_bar.material = stat_bar.material.duplicate()
 
 
@@ -40,7 +40,7 @@ func display_stats(
 
 	for index in range(stats.size()):
 		var stat: PrisonerCardStat = stats[index]
-		var bar: Sprite2D = stat_bars[index]
+		var bar: TextureRect = stat_bars[index]
 		var disabled_parent: Control = disabled_parents[index]
 
 		if not stat.enabled:

@@ -21,24 +21,67 @@
 [ext_resource type="Shader" uid="uid://droi4xlekghnq" path="res://scripts/stations/station_components/prisoner_profiler/offer_tablet/ui/card_showcase/prisoner_showcase/shaders/clean_bar.gdshader" id="16_66hxf"]
 [ext_resource type="Texture2D" uid="uid://2fph03vx6n7g" path="res://models/prisoner_profiler/prisoner_showcase/pris_generator/prisoner_showcase_gen_outline.png" id="16_maaqw"]
 [ext_resource type="Texture2D" uid="uid://ctxwjvoldy5yt" path="res://models/mutation_symbols/exsplosive.png" id="17_8m6y6"]
+[ext_resource type="Texture2D" uid="uid://d1wcsh5u1o3em" path="res://models/prisoner_profiler/prisoner_showcase/alterations/exsploisive/1.png" id="17_od26o"]
 [ext_resource type="Script" uid="uid://d382ovu7j1bsf" path="res://scripts/stations/station_components/prisoner_profiler/offer_tablet/ui/card_showcase/prisoner_showcase/prisoner_generator_manager/playback_btn_manager/playback_btn.gd" id="18_cpxox"]
-[ext_resource type="Texture2D" uid="uid://b4blowfm2iw5u" path="res://models/prisoner_profiler/prisoner_showcase/pris_generator/media_control_start.png" id="18_p8mme"]
-[ext_resource type="Texture2D" uid="uid://dstxm5apy3v1j" path="res://models/prisoner_profiler/prisoner_showcase/pris_generator/Sprite-0004.png" id="19_mp10o"]
+[ext_resource type="Texture2D" uid="uid://bprunu7cheiw4" path="res://models/prisoner_profiler/prisoner_showcase/alterations/exsploisive/2.png" id="18_nl3ep"]
+[ext_resource type="Texture2D" uid="uid://ks05ufue8if6" path="res://models/prisoner_profiler/prisoner_showcase/alterations/exsploisive/11.png" id="19_ir454"]
 [ext_resource type="Texture2D" uid="uid://gr572icpufw4" path="res://models/prisoner_profiler/prisoner_showcase/pris_generator/lights.png" id="19_od26o"]
+[ext_resource type="Texture2D" uid="uid://dd5o601ytfaj2" path="res://models/prisoner_profiler/prisoner_showcase/alterations/exsploisive/12.png" id="20_ngv6g"]
+[ext_resource type="Texture2D" uid="uid://cj4ld1337qfep" path="res://models/prisoner_profiler/prisoner_showcase/alterations/exsploisive/3.png" id="21_4ir0c"]
+[ext_resource type="Texture2D" uid="uid://pauq453bbjg4" path="res://models/prisoner_profiler/prisoner_showcase/alterations/exsploisive/4.png" id="22_ngviy"]
 [ext_resource type="Texture2D" uid="uid://cbdt3vrc6627w" path="res://models/prisoner_profiler/prisoner_card_symbols/defect_rate.png" id="22_s3kq4"]
-[ext_resource type="Texture2D" uid="uid://cej254njdeqsu" path="res://models/hidden_interpreter/loading_icon_frames.png" id="25_5bd5b"]
+[ext_resource type="Texture2D" uid="uid://d4nd1x7elc38k" path="res://models/prisoner_profiler/prisoner_showcase/alterations/exsploisive/5.png" id="23_1vaxd"]
+[ext_resource type="Texture2D" uid="uid://dwvvpwwqdh002" path="res://models/prisoner_profiler/prisoner_showcase/alterations/exsploisive/6.png" id="24_7iyyf"]
+[ext_resource type="Texture2D" uid="uid://bquluyarmokvw" path="res://models/prisoner_profiler/prisoner_showcase/alterations/exsploisive/7.png" id="25_llyer"]
 [ext_resource type="Texture2D" uid="uid://vwjm6q5s2vqk" path="res://models/prisoner_profiler/prisoner_showcase/prisoner_picks/portrait_bg.png" id="26_5bd5b"]
-[ext_resource type="Script" uid="uid://hn2pqfw7uyq7" path="res://scripts/stations/station_components/prisoner_profiler/offer_tablet/ui/reusable/detect_hint_rect.gd" id="27_6kinb"]
+[ext_resource type="Texture2D" uid="uid://b4rt8thj0ii70" path="res://models/prisoner_profiler/prisoner_showcase/alterations/exsploisive/8.png" id="26_jx7kg"]
+[ext_resource type="Texture2D" uid="uid://tg40vvghgaxo" path="res://models/prisoner_profiler/prisoner_showcase/alterations/exsploisive/9.png" id="27_lbh3s"]
 [ext_resource type="Shader" uid="uid://bepg3ch4y42dl" path="res://scripts/ui/event_notice_manager/shader/header_label_shimmer.gdshader" id="27_qls8a"]
 [ext_resource type="Texture2D" uid="uid://c1jx71621fqaa" path="res://models/prisoner_profiler/prisoner_showcase/prisoner_picks/prisoner_img.png" id="28_0wore"]
+[ext_resource type="Texture2D" uid="uid://drtrycqowmc50" path="res://models/prisoner_profiler/prisoner_showcase/alterations/exsploisive/10.png" id="28_66rfh"]
 [ext_resource type="Shader" uid="uid://5g4ipa6ob8r7" path="res://scripts/stations/station_components/prisoner_profiler/offer_tablet/ui/card_showcase/prisoner_showcase/shaders/pick_symbol.gdshader" id="29_0wore"]
 [ext_resource type="Texture2D" uid="uid://dip7y0i5o04hu" path="res://models/prisoner_profiler/prisoner_showcase/prisoner_picks/pick_symbol.png" id="29_qls8a"]
 [ext_resource type="Texture2D" uid="uid://dvjlg1boeeqvn" path="res://models/prisoner_profiler/prisoner_card_symbols/average_lifespan.png" id="31_tm4pn"]
-[ext_resource type="Texture2D" uid="uid://cdpinj15j4sk6" path="res://models/prisoner_profiler/prisoner_showcase/pris_generator/defect_death_hint_frames.png" id="32_ec6v4"]
 [ext_resource type="Texture2D" uid="uid://cydtifq87um8l" path="res://models/prisoner_profiler/prisoner_showcase/pris_generator/defect_rate_hint_pic.png" id="32_jcnst"]
 [ext_resource type="Texture2D" uid="uid://dq5dimn6bnjlo" path="res://models/breeding_screen/random_blood.png" id="32_kqe5o"]
 [ext_resource type="Texture2D" uid="uid://cowr01w4xyeno" path="res://models/prisoner_profiler/prisoner_showcase/pris_generator/another_hint.png" id="33_ec6v4"]
 [ext_resource type="Texture2D" uid="uid://bjpk42msbw3vj" path="res://models/prisoner_profiler/prisoner_showcase/alterations/none/none_img.png" id="36_voe6u"]
+[ext_resource type="Texture2D" uid="uid://bmtafnwyfpchd" path="res://models/prisoner_profiler/loading_spinner/1.png" id="38_bt2p6"]
+[ext_resource type="Texture2D" uid="uid://bl4nk5roavmcx" path="res://models/prisoner_profiler/loading_spinner/2.png" id="39_3mo4c"]
+[ext_resource type="Texture2D" uid="uid://bkacmft5w3hd" path="res://models/prisoner_profiler/prisoner_showcase/pris_generator/hint_pic_1_frames/1.png" id="39_lbh3s"]
+[ext_resource type="Texture2D" uid="uid://b31dn3fif55v1" path="res://models/prisoner_profiler/prisoner_showcase/pris_generator/hint_pic_1_frames/2.png" id="40_66rfh"]
+[ext_resource type="Texture2D" uid="uid://7ww2minqoirw" path="res://models/prisoner_profiler/loading_spinner/11.png" id="40_w8xy4"]
+[ext_resource type="Texture2D" uid="uid://c2mf8a1dpse15" path="res://models/prisoner_profiler/prisoner_showcase/pris_generator/hint_pic_1_frames/3.png" id="41_3pcx7"]
+[ext_resource type="Texture2D" uid="uid://cwn8kjv1t78u0" path="res://models/prisoner_profiler/loading_spinner/12.png" id="41_8gq58"]
+[ext_resource type="Texture2D" uid="uid://dmfkdrjdueswp" path="res://models/prisoner_profiler/prisoner_showcase/pris_generator/hint_pic_1_frames/4.png" id="42_1jiy3"]
+[ext_resource type="Texture2D" uid="uid://1skscm77aowb" path="res://models/prisoner_profiler/loading_spinner/13.png" id="42_jddte"]
+[ext_resource type="Texture2D" uid="uid://bhutk283oa6sb" path="res://models/prisoner_profiler/loading_spinner/14.png" id="43_2vrck"]
+[ext_resource type="Texture2D" uid="uid://5rn3clw5bxs3" path="res://models/prisoner_profiler/prisoner_showcase/pris_generator/hint_pic_1_frames/5.png" id="43_dfyy2"]
+[ext_resource type="Texture2D" uid="uid://c6gd2m33t61io" path="res://models/prisoner_profiler/prisoner_showcase/pris_generator/hint_pic_1_frames/6.png" id="44_mm2eh"]
+[ext_resource type="Texture2D" uid="uid://clut8hpscyd7o" path="res://models/prisoner_profiler/loading_spinner/15.png" id="44_ou330"]
+[ext_resource type="Texture2D" uid="uid://c5208cdwwag3q" path="res://models/prisoner_profiler/loading_spinner/16.png" id="45_fd1ms"]
+[ext_resource type="Texture2D" uid="uid://s76vgcbxv1b1" path="res://models/prisoner_profiler/prisoner_showcase/pris_generator/hint_pic_1_frames/7.png" id="45_vgs13"]
+[ext_resource type="Texture2D" uid="uid://ymry7jy38bl3" path="res://models/prisoner_profiler/loading_spinner/17.png" id="46_4hmbf"]
+[ext_resource type="Texture2D" uid="uid://bdvp1qe55e3e5" path="res://models/prisoner_profiler/prisoner_showcase/pris_generator/hint_pic_1_frames/8.png" id="46_dy1po"]
+[ext_resource type="Texture2D" uid="uid://dn716dtnb3gji" path="res://models/prisoner_profiler/prisoner_showcase/pris_generator/hint_pic_1_frames/9.png" id="47_f2tq1"]
+[ext_resource type="Texture2D" uid="uid://b6xxid1kqhrni" path="res://models/prisoner_profiler/loading_spinner/18.png" id="47_o77l0"]
+[ext_resource type="Texture2D" uid="uid://dp68if4clhv68" path="res://models/prisoner_profiler/loading_spinner/19.png" id="48_bwydx"]
+[ext_resource type="Texture2D" uid="uid://ddij4uvsuh8nu" path="res://models/prisoner_profiler/loading_spinner/20.png" id="49_icqm8"]
+[ext_resource type="Texture2D" uid="uid://jvb4w3ejboh1" path="res://models/prisoner_profiler/loading_spinner/3.png" id="50_k3d8h"]
+[ext_resource type="Texture2D" uid="uid://x0otwwj64fhg" path="res://models/prisoner_profiler/loading_spinner/21.png" id="51_50brl"]
+[ext_resource type="Texture2D" uid="uid://cdbv277c0w8c" path="res://models/prisoner_profiler/loading_spinner/22.png" id="52_j6ydu"]
+[ext_resource type="Texture2D" uid="uid://boer5wyfurdjt" path="res://models/prisoner_profiler/loading_spinner/23.png" id="53_041q5"]
+[ext_resource type="Texture2D" uid="uid://cxxchwupufouj" path="res://models/prisoner_profiler/loading_spinner/24.png" id="54_4xsrw"]
+[ext_resource type="Texture2D" uid="uid://cpqijpe2idh2f" path="res://models/prisoner_profiler/loading_spinner/25.png" id="55_cof1q"]
+[ext_resource type="Texture2D" uid="uid://d1l2uaybd3a6l" path="res://models/prisoner_profiler/loading_spinner/4.png" id="56_ueo72"]
+[ext_resource type="Texture2D" uid="uid://dc8fkheev23rs" path="res://models/prisoner_profiler/loading_spinner/5.png" id="57_j0mhg"]
+[ext_resource type="Texture2D" uid="uid://dyfjayh0eqq7c" path="res://models/prisoner_profiler/loading_spinner/6.png" id="58_jmwu4"]
+[ext_resource type="Texture2D" uid="uid://ts3dpn7y6fw8" path="res://models/prisoner_profiler/loading_spinner/7.png" id="59_b80eu"]
+[ext_resource type="Texture2D" uid="uid://cv3yalcvumll3" path="res://models/prisoner_profiler/loading_spinner/8.png" id="60_st2qm"]
+[ext_resource type="Texture2D" uid="uid://b1k44lsvpdnlf" path="res://models/prisoner_profiler/loading_spinner/9.png" id="61_j7ha7"]
+[ext_resource type="Texture2D" uid="uid://bp64xbretfulo" path="res://models/prisoner_profiler/loading_spinner/10.png" id="62_m1d8j"]
+[ext_resource type="Script" uid="uid://ciawk6q2rftr" path="res://scripts/stations/station_components/prisoner_profiler/offer_tablet/ui/card_showcase/prisoner_showcase/hint_parents/average_lifespan.gd" id="79_w8xy4"]
+[ext_resource type="Script" uid="uid://dmjodxverdafx" path="res://scripts/stations/station_components/prisoner_profiler/offer_tablet/ui/card_showcase/prisoner_showcase/hint_parents/blood_type.gd" id="80_3mo4c"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_voe6u"]
 shader = ExtResource("27_qls8a")
@@ -48,6 +91,33 @@ shader_parameter/shimmer_strength = 0.0
 shader_parameter/scanline_strength = 0.08
 shader_parameter/scanline_density = 90.17000423557501
 shader_parameter/hologram_tint = Color(1, 0.69, 0.69, 1)
+
+[sub_resource type="AnimatedTexture" id="AnimatedTexture_tnkg2"]
+frames = 12
+speed_scale = 5.0
+frame_0/texture = ExtResource("17_od26o")
+frame_1/texture = ExtResource("18_nl3ep")
+frame_1/duration = 1.0
+frame_2/texture = ExtResource("21_4ir0c")
+frame_2/duration = 1.0
+frame_3/texture = ExtResource("22_ngviy")
+frame_3/duration = 1.0
+frame_4/texture = ExtResource("23_1vaxd")
+frame_4/duration = 1.0
+frame_5/texture = ExtResource("24_7iyyf")
+frame_5/duration = 1.0
+frame_6/texture = ExtResource("25_llyer")
+frame_6/duration = 1.0
+frame_7/texture = ExtResource("26_jx7kg")
+frame_7/duration = 1.0
+frame_8/texture = ExtResource("27_lbh3s")
+frame_8/duration = 1.0
+frame_9/texture = ExtResource("28_66rfh")
+frame_9/duration = 1.0
+frame_10/texture = ExtResource("19_ir454")
+frame_10/duration = 1.0
+frame_11/texture = ExtResource("20_ngv6g")
+frame_11/duration = 1.0
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_cnell"]
 load_path = "res://.godot/imported/media_control_start.png-e5420cacde305290626199b3bb0d6161.ctex"
@@ -72,79 +142,82 @@ shader_parameter/fill_duration = 0.10000000149012
 shader_parameter/fill_color = Color(1, 0, 0.05000019, 1)
 shader_parameter/fill_opacity = 1.0
 
+[sub_resource type="AnimatedTexture" id="AnimatedTexture_ngviy"]
+frames = 25
+speed_scale = 20.0
+frame_0/texture = ExtResource("38_bt2p6")
+frame_1/texture = ExtResource("39_3mo4c")
+frame_1/duration = 1.0
+frame_2/texture = ExtResource("50_k3d8h")
+frame_2/duration = 1.0
+frame_3/texture = ExtResource("56_ueo72")
+frame_3/duration = 1.0
+frame_4/texture = ExtResource("57_j0mhg")
+frame_4/duration = 1.0
+frame_5/texture = ExtResource("58_jmwu4")
+frame_5/duration = 1.0
+frame_6/texture = ExtResource("59_b80eu")
+frame_6/duration = 1.0
+frame_7/texture = ExtResource("60_st2qm")
+frame_7/duration = 1.0
+frame_8/texture = ExtResource("61_j7ha7")
+frame_8/duration = 1.0
+frame_9/texture = ExtResource("62_m1d8j")
+frame_9/duration = 1.0
+frame_10/texture = ExtResource("40_w8xy4")
+frame_10/duration = 1.0
+frame_11/texture = ExtResource("41_8gq58")
+frame_11/duration = 1.0
+frame_12/texture = ExtResource("42_jddte")
+frame_12/duration = 1.0
+frame_13/texture = ExtResource("43_2vrck")
+frame_13/duration = 1.0
+frame_14/texture = ExtResource("44_ou330")
+frame_14/duration = 1.0
+frame_15/texture = ExtResource("45_fd1ms")
+frame_15/duration = 1.0
+frame_16/texture = ExtResource("46_4hmbf")
+frame_16/duration = 1.0
+frame_17/texture = ExtResource("47_o77l0")
+frame_17/duration = 1.0
+frame_18/texture = ExtResource("48_bwydx")
+frame_18/duration = 1.0
+frame_19/texture = ExtResource("49_icqm8")
+frame_19/duration = 1.0
+frame_20/texture = ExtResource("51_50brl")
+frame_20/duration = 1.0
+frame_21/texture = ExtResource("52_j6ydu")
+frame_21/duration = 1.0
+frame_22/texture = ExtResource("53_041q5")
+frame_22/duration = 1.0
+frame_23/texture = ExtResource("54_4xsrw")
+frame_23/duration = 1.0
+frame_24/texture = ExtResource("55_cof1q")
+frame_24/duration = 1.0
+
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_66hxf"]
 load_path = "res://.godot/imported/defect_rate.png-b08f0b90deb705d5f0620d490b57daeb.ctex"
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_voe6u"]
-atlas = ExtResource("32_ec6v4")
-region = Rect2(0, 0, 120, 56)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_ggaiv"]
-atlas = ExtResource("32_ec6v4")
-region = Rect2(120, 0, 120, 56)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_8m6y6"]
-atlas = ExtResource("32_ec6v4")
-region = Rect2(240, 0, 120, 56)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_k1of7"]
-atlas = ExtResource("32_ec6v4")
-region = Rect2(360, 0, 120, 56)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_tgfim"]
-atlas = ExtResource("32_ec6v4")
-region = Rect2(480, 0, 120, 56)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_jfjj5"]
-atlas = ExtResource("32_ec6v4")
-region = Rect2(600, 0, 120, 56)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_2qex1"]
-atlas = ExtResource("32_ec6v4")
-region = Rect2(720, 0, 120, 56)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_rd5xo"]
-atlas = ExtResource("32_ec6v4")
-region = Rect2(840, 0, 120, 56)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_w0843"]
-atlas = ExtResource("32_ec6v4")
-region = Rect2(960, 0, 120, 56)
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_keru6"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_voe6u")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_ggaiv")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_8m6y6")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_k1of7")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_tgfim")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_jfjj5")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_2qex1")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_rd5xo")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_w0843")
-}],
-"loop": 1,
-"name": &"default",
-"speed": 10.0
-}]
+[sub_resource type="AnimatedTexture" id="AnimatedTexture_nl3ep"]
+frames = 9
+speed_scale = 5.0
+frame_0/texture = ExtResource("39_lbh3s")
+frame_1/texture = ExtResource("40_66rfh")
+frame_1/duration = 1.0
+frame_2/texture = ExtResource("41_3pcx7")
+frame_2/duration = 1.0
+frame_3/texture = ExtResource("42_1jiy3")
+frame_3/duration = 1.0
+frame_4/texture = ExtResource("43_dfyy2")
+frame_4/duration = 1.0
+frame_5/texture = ExtResource("44_mm2eh")
+frame_5/duration = 1.0
+frame_6/texture = ExtResource("45_vgs13")
+frame_6/duration = 1.0
+frame_7/texture = ExtResource("46_dy1po")
+frame_7/duration = 1.0
+frame_8/texture = ExtResource("47_f2tq1")
+frame_8/duration = 1.0
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_0wore"]
 shader = ExtResource("29_0wore")
@@ -162,275 +235,7 @@ shader_parameter/hologram_tint = Color(1, 0, 0, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_od26o"]
 bg_color = Color(0.14117648, 0.007843138, 0, 1)
-corner_radius_top_left = 3
-corner_radius_top_right = 3
-corner_radius_bottom_right = 3
-corner_radius_bottom_left = 3
-expand_margin_left = 3.0
-expand_margin_top = 3.0
-expand_margin_right = 3.0
-expand_margin_bottom = 3.0
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_5bd5b"]
-atlas = ExtResource("19_mp10o")
-region = Rect2(0, 0, 86, 20)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_cpxox"]
-atlas = ExtResource("19_mp10o")
-region = Rect2(86, 0, 86, 20)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_6kinb"]
-atlas = ExtResource("19_mp10o")
-region = Rect2(172, 0, 86, 20)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_qls8a"]
-atlas = ExtResource("19_mp10o")
-region = Rect2(258, 0, 86, 20)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_0wore"]
-atlas = ExtResource("19_mp10o")
-region = Rect2(344, 0, 86, 20)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_dxax7"]
-atlas = ExtResource("19_mp10o")
-region = Rect2(430, 0, 86, 20)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_tm4pn"]
-atlas = ExtResource("19_mp10o")
-region = Rect2(516, 0, 86, 20)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_kqe5o"]
-atlas = ExtResource("19_mp10o")
-region = Rect2(602, 0, 86, 20)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_jcnst"]
-atlas = ExtResource("19_mp10o")
-region = Rect2(688, 0, 86, 20)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_ec6v4"]
-atlas = ExtResource("19_mp10o")
-region = Rect2(774, 0, 86, 20)
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_qa1qv"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_5bd5b")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_cpxox")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_6kinb")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_qls8a")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_0wore")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_dxax7")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_tm4pn")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_kqe5o")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_jcnst")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_ec6v4")
-}],
-"loop": 1,
-"name": &"Default",
-"speed": 5.0
-}]
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_vdtrj"]
-atlas = ExtResource("25_5bd5b")
-region = Rect2(0, 0, 136, 136)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_xnt4j"]
-atlas = ExtResource("25_5bd5b")
-region = Rect2(136, 0, 136, 136)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_7k14w"]
-atlas = ExtResource("25_5bd5b")
-region = Rect2(272, 0, 136, 136)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_7klm7"]
-atlas = ExtResource("25_5bd5b")
-region = Rect2(408, 0, 136, 136)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_m7bdd"]
-atlas = ExtResource("25_5bd5b")
-region = Rect2(544, 0, 136, 136)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_nknuw"]
-atlas = ExtResource("25_5bd5b")
-region = Rect2(680, 0, 136, 136)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_owwka"]
-atlas = ExtResource("25_5bd5b")
-region = Rect2(816, 0, 136, 136)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_v1gv7"]
-atlas = ExtResource("25_5bd5b")
-region = Rect2(952, 0, 136, 136)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_gmhka"]
-atlas = ExtResource("25_5bd5b")
-region = Rect2(1088, 0, 136, 136)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_uvfmv"]
-atlas = ExtResource("25_5bd5b")
-region = Rect2(1224, 0, 136, 136)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_02a8g"]
-atlas = ExtResource("25_5bd5b")
-region = Rect2(1360, 0, 136, 136)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_w77m4"]
-atlas = ExtResource("25_5bd5b")
-region = Rect2(1496, 0, 136, 136)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_oepyr"]
-atlas = ExtResource("25_5bd5b")
-region = Rect2(1632, 0, 136, 136)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_khfas"]
-atlas = ExtResource("25_5bd5b")
-region = Rect2(1768, 0, 136, 136)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_ui4rg"]
-atlas = ExtResource("25_5bd5b")
-region = Rect2(1904, 0, 136, 136)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_63g8e"]
-atlas = ExtResource("25_5bd5b")
-region = Rect2(2040, 0, 136, 136)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_j4gt5"]
-atlas = ExtResource("25_5bd5b")
-region = Rect2(2176, 0, 136, 136)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_7d0mg"]
-atlas = ExtResource("25_5bd5b")
-region = Rect2(2312, 0, 136, 136)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_kthn1"]
-atlas = ExtResource("25_5bd5b")
-region = Rect2(2448, 0, 136, 136)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_qptu8"]
-atlas = ExtResource("25_5bd5b")
-region = Rect2(2584, 0, 136, 136)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_83pli"]
-atlas = ExtResource("25_5bd5b")
-region = Rect2(2720, 0, 136, 136)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_qugh8"]
-atlas = ExtResource("25_5bd5b")
-region = Rect2(2856, 0, 136, 136)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_piwhk"]
-atlas = ExtResource("25_5bd5b")
-region = Rect2(2992, 0, 136, 136)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_4gq6o"]
-atlas = ExtResource("25_5bd5b")
-region = Rect2(3128, 0, 136, 136)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_ch6v2"]
-atlas = ExtResource("25_5bd5b")
-region = Rect2(3264, 0, 136, 136)
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_cpxox"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_vdtrj")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_xnt4j")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_7k14w")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_7klm7")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_m7bdd")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_nknuw")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_owwka")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_v1gv7")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_gmhka")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_uvfmv")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_02a8g")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_w77m4")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_oepyr")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_khfas")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_ui4rg")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_63g8e")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_j4gt5")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_7d0mg")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_kthn1")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_qptu8")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_83pli")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_qugh8")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_piwhk")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_4gq6o")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_ch6v2")
-}],
-"loop": 1,
-"name": &"default",
-"speed": 5.0
-}]
+expand_margin_right = 1.0
 
 [node name="PrisonerShowcase" type="Control" unique_id=1584234701]
 custom_minimum_size = Vector2(1216, 392)
@@ -529,6 +334,8 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 
 [node name="PortraitBG" type="ColorRect" parent="Content/Alterations/Background" unique_id=703042028]
 layout_mode = 1
@@ -597,6 +404,7 @@ offset_bottom = 0.16798401
 color = Color(0.072342776, 0.0021118945, 0, 1)
 
 [node name="None" type="Control" parent="Content/Alterations" unique_id=2043173872]
+visible = false
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -675,14 +483,15 @@ metadata/_edit_use_anchors_ = true
 
 [node name="PortraitBG" type="TextureRect" parent="Content/Alterations/Exsplosive/Portrait" unique_id=1820188988]
 texture_filter = 1
-layout_mode = 0
-offset_left = 192.0
-offset_top = 115.0
-offset_right = 192.0
-offset_bottom = 115.0
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = 13.849472
+grow_horizontal = 2
+grow_vertical = 2
 scale = Vector2(1, 0.93)
-
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Content/Alterations/Exsplosive/Portrait/PortraitBG" unique_id=94711758]
+texture = SubResource("AnimatedTexture_tnkg2")
 
 [node name="Body" type="VBoxContainer" parent="Content/Alterations/Exsplosive" unique_id=1506690724]
 layout_mode = 1
@@ -774,11 +583,12 @@ color = Color(0.34, 0.0408, 0.0408, 1)
 
 [node name="Content" type="HBoxContainer" parent="Content/MiddleSection/PrisGenerator/GeneratorHeader" unique_id=40118536]
 layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
+anchors_preset = -1
+anchor_right = 0.98214287
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+metadata/_edit_use_anchors_ = true
 
 [node name="HeaderLabel" type="Label" parent="Content/MiddleSection/PrisGenerator/GeneratorHeader/Content" unique_id=369571590]
 texture_filter = 1
@@ -801,75 +611,42 @@ stretch_mode = 5
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Content/MiddleSection/PrisGenerator/GeneratorHeader/Content/AdvanceLightSprite" unique_id=158119699]
 
 [node name="PlaybackBtnParent" type="Control" parent="Content/MiddleSection/PrisGenerator/GeneratorHeader/Content" unique_id=174930443]
+custom_minimum_size = Vector2(32, 27.950043)
 layout_mode = 2
 size_flags_horizontal = 10
 
-[node name="PlaybackBtn" type="Control" parent="Content/MiddleSection/PrisGenerator/GeneratorHeader/Content/PlaybackBtnParent" unique_id=404372614]
-custom_minimum_size = Vector2(22, 22)
+[node name="PlaybackBtn" type="AspectRatioContainer" parent="Content/MiddleSection/PrisGenerator/GeneratorHeader/Content/PlaybackBtnParent" unique_id=1983172978]
+custom_minimum_size = Vector2(32, 27.950043)
 layout_mode = 1
-anchors_preset = 6
-anchor_left = 1.0
-anchor_top = 0.5
+anchors_preset = 15
 anchor_right = 1.0
-anchor_bottom = 0.5
-offset_left = -32.0
-offset_top = -16.0
-offset_bottom = 16.0
-grow_horizontal = 0
+anchor_bottom = 1.0
+grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 0
+ratio = 1.165
+stretch_mode = 0
 script = ExtResource("18_cpxox")
 
 [node name="HoverRect" type="ColorRect" parent="Content/MiddleSection/PrisGenerator/GeneratorHeader/Content/PlaybackBtnParent/PlaybackBtn" unique_id=251486276]
 visible = false
 texture_filter = 1
 custom_minimum_size = Vector2(22, 23)
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.094000004
-anchor_top = 0.094000004
-anchor_right = 0.89400005
-anchor_bottom = 0.93700004
-offset_left = -0.008000374
-offset_top = -0.008000135
-offset_right = 6.3919983
-offset_bottom = 6.765995
-grow_horizontal = 2
-grow_vertical = 2
-scale = Vector2(0.8, 0.8)
+layout_mode = 2
+offset_transform_enabled = true
+offset_transform_scale = Vector2(1.1, 1.1)
 mouse_filter = 2
 
 [node name="BG" type="ColorRect" parent="Content/MiddleSection/PrisGenerator/GeneratorHeader/Content/PlaybackBtnParent/PlaybackBtn" unique_id=1503041208]
 custom_minimum_size = Vector2(22, 23)
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -11.0
-offset_top = -11.5
-offset_right = 11.0
-offset_bottom = 11.5
-grow_horizontal = 2
-grow_vertical = 2
+layout_mode = 2
+mouse_filter = 2
 color = Color(0.14117648, 0.007843138, 0, 1)
 
 [node name="BtnTextureRect" type="TextureRect" parent="Content/MiddleSection/PrisGenerator/GeneratorHeader/Content/PlaybackBtnParent/PlaybackBtn" unique_id=1386632075]
 texture_filter = 1
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.21825
-anchor_top = 0.2495
-anchor_right = 0.76512504
-anchor_bottom = 0.75025004
-offset_left = 0.015999794
-offset_top = 0.015999794
-offset_right = 5.015999
-offset_bottom = 5.241995
-grow_horizontal = 2
-grow_vertical = 2
-scale = Vector2(0.8, 0.8)
-mouse_filter = 0
+layout_mode = 2
+mouse_filter = 2
 texture = SubResource("CompressedTexture2D_cnell")
 expand_mode = 1
 metadata/_edit_use_anchors_ = true
@@ -910,7 +687,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.14117648, 0.007812619, 0, 1)
 
-[node name="PrisonerExample2" type="Control" parent="Content/MiddleSection/PrisGenerator/Generator" unique_id=2084970714]
+[node name="PrisonerExample" type="Control" parent="Content/MiddleSection/PrisGenerator/Generator" unique_id=2084970714]
 layout_mode = 1
 anchor_left = 0.004464286
 anchor_top = 0.0125
@@ -921,7 +698,7 @@ offset_right = 0.12799835
 offset_bottom = 0.11999893
 metadata/_edit_use_anchors_ = true
 
-[node name="PrisonerStats" type="VBoxContainer" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample2" unique_id=1513737999]
+[node name="PrisonerStats" type="VBoxContainer" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample" unique_id=1513737999]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.03153153
@@ -934,11 +711,11 @@ theme_override_constants/separation = 28
 alignment = 1
 metadata/_edit_use_anchors_ = true
 
-[node name="Strength" type="Control" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample2/PrisonerStats" unique_id=1114853]
+[node name="Strength" type="Control" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats" unique_id=1114853]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 
-[node name="Core" type="VBoxContainer" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample2/PrisonerStats/Strength" unique_id=863761300]
+[node name="Core" type="VBoxContainer" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats/Strength" unique_id=863761300]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -947,7 +724,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 3
 
-[node name="StatTypeLabel" type="Label" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample2/PrisonerStats/Strength/Core" unique_id=27631845]
+[node name="StatTypeLabel" type="Label" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats/Strength/Core" unique_id=27631845]
 texture_filter = 1
 layout_mode = 2
 theme_override_fonts/font = ExtResource("3_o3brn")
@@ -955,7 +732,7 @@ theme_override_font_sizes/font_size = 14
 text = "Strength"
 vertical_alignment = 2
 
-[node name="Bar" type="TextureRect" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample2/PrisonerStats/Strength/Core" unique_id=1068151605]
+[node name="Bar" type="TextureRect" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats/Strength/Core" unique_id=1068151605]
 texture_filter = 1
 material = SubResource("ShaderMaterial_o3brn")
 custom_minimum_size = Vector2(0, 25)
@@ -963,7 +740,7 @@ layout_mode = 2
 texture = ExtResource("2_jcdp0")
 expand_mode = 1
 
-[node name="DefectBar" type="TextureRect" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample2/PrisonerStats/Strength/Core" unique_id=628117747]
+[node name="DefectBar" type="TextureRect" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats/Strength/Core" unique_id=628117747]
 texture_filter = 1
 material = SubResource("ShaderMaterial_f0sis")
 custom_minimum_size = Vector2(0, 5)
@@ -973,7 +750,7 @@ offset_transform_pivot_ratio = Vector2(0.5, -0.08)
 texture = ExtResource("3_lnr22")
 expand_mode = 1
 
-[node name="Disabled" type="Control" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample2/PrisonerStats/Strength" unique_id=373387581]
+[node name="Disabled" type="Control" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats/Strength" unique_id=373387581]
 visible = false
 layout_mode = 1
 anchor_top = 0.34
@@ -983,7 +760,7 @@ grow_horizontal = 2
 grow_vertical = 2
 metadata/_edit_use_anchors_ = true
 
-[node name="DisabledBG" type="ColorRect" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample2/PrisonerStats/Strength/Disabled" unique_id=1196933736]
+[node name="DisabledBG" type="ColorRect" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats/Strength/Disabled" unique_id=1196933736]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -992,7 +769,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.21, 0.21, 0.21, 1)
 
-[node name="DisabledLabel" type="Label" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample2/PrisonerStats/Strength/Disabled" unique_id=588782359]
+[node name="DisabledLabel" type="Label" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats/Strength/Disabled" unique_id=588782359]
 texture_filter = 1
 layout_mode = 1
 anchors_preset = 15
@@ -1007,11 +784,11 @@ text = "Off"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Intelligence" type="Control" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample2/PrisonerStats" unique_id=1699768267]
+[node name="Intelligence" type="Control" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats" unique_id=1699768267]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 
-[node name="Core" type="VBoxContainer" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample2/PrisonerStats/Intelligence" unique_id=802325281]
+[node name="Core" type="VBoxContainer" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats/Intelligence" unique_id=802325281]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -1020,7 +797,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 3
 
-[node name="StatTypeLabel" type="Label" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample2/PrisonerStats/Intelligence/Core" unique_id=473568398]
+[node name="StatTypeLabel" type="Label" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats/Intelligence/Core" unique_id=473568398]
 texture_filter = 1
 layout_mode = 2
 theme_override_fonts/font = ExtResource("3_o3brn")
@@ -1028,7 +805,7 @@ theme_override_font_sizes/font_size = 14
 text = "Intelligence"
 vertical_alignment = 2
 
-[node name="Bar" type="TextureRect" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample2/PrisonerStats/Intelligence/Core" unique_id=1811897727]
+[node name="Bar" type="TextureRect" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats/Intelligence/Core" unique_id=1811897727]
 texture_filter = 1
 material = SubResource("ShaderMaterial_o3brn")
 custom_minimum_size = Vector2(0, 25)
@@ -1036,7 +813,7 @@ layout_mode = 2
 texture = ExtResource("2_jcdp0")
 expand_mode = 1
 
-[node name="DefectBar" type="TextureRect" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample2/PrisonerStats/Intelligence/Core" unique_id=16457871]
+[node name="DefectBar" type="TextureRect" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats/Intelligence/Core" unique_id=16457871]
 texture_filter = 1
 material = SubResource("ShaderMaterial_f0sis")
 custom_minimum_size = Vector2(0, 5)
@@ -1046,7 +823,7 @@ offset_transform_pivot_ratio = Vector2(0.5, -0.08)
 texture = ExtResource("3_lnr22")
 expand_mode = 1
 
-[node name="Disabled" type="Control" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample2/PrisonerStats/Intelligence" unique_id=2024120260]
+[node name="Disabled" type="Control" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats/Intelligence" unique_id=2024120260]
 visible = false
 layout_mode = 1
 anchor_top = 0.34
@@ -1056,7 +833,7 @@ grow_horizontal = 2
 grow_vertical = 2
 metadata/_edit_use_anchors_ = true
 
-[node name="DisabledBG" type="ColorRect" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample2/PrisonerStats/Intelligence/Disabled" unique_id=888414107]
+[node name="DisabledBG" type="ColorRect" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats/Intelligence/Disabled" unique_id=888414107]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -1065,7 +842,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.21, 0.21, 0.21, 1)
 
-[node name="DisabledLabel" type="Label" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample2/PrisonerStats/Intelligence/Disabled" unique_id=1944268381]
+[node name="DisabledLabel" type="Label" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats/Intelligence/Disabled" unique_id=1944268381]
 texture_filter = 1
 layout_mode = 1
 anchors_preset = 15
@@ -1080,11 +857,11 @@ text = "Off"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Community" type="Control" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample2/PrisonerStats" unique_id=1844449859]
+[node name="Community" type="Control" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats" unique_id=1844449859]
 custom_minimum_size = Vector2(0, 50)
 layout_mode = 2
 
-[node name="Core" type="VBoxContainer" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample2/PrisonerStats/Community" unique_id=774177598]
+[node name="Core" type="VBoxContainer" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats/Community" unique_id=774177598]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -1093,7 +870,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 3
 
-[node name="StatTypeLabel" type="Label" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample2/PrisonerStats/Community/Core" unique_id=1374463723]
+[node name="StatTypeLabel" type="Label" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats/Community/Core" unique_id=1374463723]
 texture_filter = 1
 layout_mode = 2
 theme_override_fonts/font = ExtResource("3_o3brn")
@@ -1101,7 +878,7 @@ theme_override_font_sizes/font_size = 14
 text = "Community"
 vertical_alignment = 2
 
-[node name="Bar" type="TextureRect" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample2/PrisonerStats/Community/Core" unique_id=867060204]
+[node name="Bar" type="TextureRect" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats/Community/Core" unique_id=867060204]
 texture_filter = 1
 material = SubResource("ShaderMaterial_o3brn")
 custom_minimum_size = Vector2(0, 25)
@@ -1109,7 +886,7 @@ layout_mode = 2
 texture = ExtResource("2_jcdp0")
 expand_mode = 1
 
-[node name="DefectBar" type="TextureRect" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample2/PrisonerStats/Community/Core" unique_id=1248049100]
+[node name="DefectBar" type="TextureRect" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats/Community/Core" unique_id=1248049100]
 texture_filter = 1
 material = SubResource("ShaderMaterial_f0sis")
 custom_minimum_size = Vector2(0, 5)
@@ -1119,7 +896,7 @@ offset_transform_pivot_ratio = Vector2(0.5, -0.08)
 texture = ExtResource("3_lnr22")
 expand_mode = 1
 
-[node name="Disabled" type="Control" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample2/PrisonerStats/Community" unique_id=1820458060]
+[node name="Disabled" type="Control" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats/Community" unique_id=1820458060]
 visible = false
 layout_mode = 1
 anchor_top = 0.34
@@ -1129,7 +906,7 @@ grow_horizontal = 2
 grow_vertical = 2
 metadata/_edit_use_anchors_ = true
 
-[node name="DisabledBG" type="ColorRect" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample2/PrisonerStats/Community/Disabled" unique_id=2053017388]
+[node name="DisabledBG" type="ColorRect" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats/Community/Disabled" unique_id=2053017388]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -1138,7 +915,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.21, 0.21, 0.21, 1)
 
-[node name="DisabledLabel" type="Label" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample2/PrisonerStats/Community/Disabled" unique_id=554281317]
+[node name="DisabledLabel" type="Label" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats/Community/Disabled" unique_id=554281317]
 texture_filter = 1
 layout_mode = 1
 anchors_preset = 15
@@ -1153,47 +930,133 @@ text = "Off"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="DebugStatDataLabels" type="Control" parent="Content/MiddleSection/PrisGenerator/Generator" unique_id=40456625]
+[node name="DebugStatDataLabels" type="Control" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample" unique_id=40456625]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -2.0
+offset_top = -2.0
+offset_right = -2.0
+offset_bottom = -2.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PrisonerStats" type="VBoxContainer" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/DebugStatDataLabels" unique_id=570725806]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 28
+alignment = 1
+
+[node name="Strength" type="Control" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/DebugStatDataLabels/PrisonerStats" unique_id=377726081]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/DebugStatDataLabels/PrisonerStats/Strength" unique_id=664902327]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, -8.785)
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0.66, 0.046199996, 0.056429844, 1)
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="Intelligence" type="Control" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/DebugStatDataLabels/PrisonerStats" unique_id=1198364402]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/DebugStatDataLabels/PrisonerStats/Intelligence" unique_id=333232738]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, -8.785)
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0.66, 0.046199996, 0.056429844, 1)
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="Community" type="Control" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/DebugStatDataLabels/PrisonerStats" unique_id=1117103142]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/DebugStatDataLabels/PrisonerStats/Community" unique_id=2110010855]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, -8.785)
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0.66, 0.046199996, 0.056429844, 1)
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="Loading" type="Control" parent="Content/MiddleSection/PrisGenerator/Generator" unique_id=384542571]
 visible = false
-anchors_preset = 0
-offset_left = 2.0
-offset_top = 6.0
-offset_right = 442.0
-offset_bottom = 6.0
+texture_filter = 1
+layout_mode = 1
+anchor_left = 0.004464286
+anchor_top = 0.008333334
+anchor_right = 0.99553573
+anchor_bottom = 0.9916667
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
 
-[node name="StrengthLabel" type="Label" parent="Content/MiddleSection/PrisGenerator/Generator/DebugStatDataLabels" unique_id=274711555]
-layout_mode = 0
-offset_left = 413.0
-offset_top = 60.0
-offset_right = 805.0
-offset_bottom = 83.0
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_outline_color = Color(0.66, 0.046199996, 0.056429844, 1)
-text = "Under"
-horizontal_alignment = 1
-vertical_alignment = 1
+[node name="BG" type="ColorRect" parent="Content/MiddleSection/PrisGenerator/Generator/Loading" unique_id=240534980]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.14117648, 0.007812619, 0, 1)
 
-[node name="IntelligenceLabel" type="Label" parent="Content/MiddleSection/PrisGenerator/Generator/DebugStatDataLabels" unique_id=1606678999]
-layout_mode = 0
-offset_left = 413.0
-offset_top = 144.0
-offset_right = 805.0
-offset_bottom = 167.0
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_outline_color = Color(0.66, 0.046199996, 0.056429844, 1)
-text = "Under"
-horizontal_alignment = 1
-vertical_alignment = 1
+[node name="MarginContainer" type="MarginContainer" parent="Content/MiddleSection/PrisGenerator/Generator/Loading" unique_id=540172432]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
 
-[node name="CommunityLabel" type="Label" parent="Content/MiddleSection/PrisGenerator/Generator/DebugStatDataLabels" unique_id=1133653514]
-layout_mode = 0
-offset_left = 413.0
-offset_top = 224.0
-offset_right = 805.0
-offset_bottom = 247.0
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_outline_color = Color(0.66, 0.046199996, 0.056429844, 1)
-text = "Under"
+[node name="Content" type="VBoxContainer" parent="Content/MiddleSection/PrisGenerator/Generator/Loading/MarginContainer" unique_id=1865974592]
+layout_mode = 2
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="Content/MiddleSection/PrisGenerator/Generator/Loading/MarginContainer/Content" unique_id=121848799]
+texture_filter = 1
+layout_mode = 2
+mouse_filter = 2
+texture = SubResource("AnimatedTexture_ngviy")
+stretch_mode = 5
+
+[node name="HeaderLabel" type="Label" parent="Content/MiddleSection/PrisGenerator/Generator/Loading/MarginContainer/Content" unique_id=637104983]
+texture_filter = 1
+layout_mode = 2
+size_flags_vertical = 1
+theme_override_fonts/font = ExtResource("2_5m33n")
+theme_override_font_sizes/font_size = 40
+text = "Loading..."
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -1251,14 +1114,15 @@ modulate = Color(1, 0.050000012, 0, 1)
 texture_filter = 1
 custom_minimum_size = Vector2(32, 32)
 layout_mode = 2
+offset_transform_enabled = true
 mouse_filter = 2
 texture = SubResource("CompressedTexture2D_66hxf")
 expand_mode = 1
-stretch_mode = 5
 
 [node name="DeathRatePercantLabel" type="Label" parent="Content/MiddleSection/DefectRateDisplay/TotalDefectParent/TotalDefect/Content/TotalDefect" unique_id=316515449]
 texture_filter = 1
 layout_mode = 2
+offset_transform_enabled = true
 theme_override_colors/font_color = Color(0.6745098, 0.03529412, 0.023529412, 1)
 theme_override_fonts/font = ExtResource("2_5m33n")
 theme_override_font_sizes/font_size = 26
@@ -1268,6 +1132,8 @@ vertical_alignment = 1
 [node name="HintParent" type="Control" parent="Content/MiddleSection/DefectRateDisplay/TotalDefectParent/TotalDefect" unique_id=675045102]
 visible = false
 layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
 
 [node name="DefectRateHint" type="Control" parent="Content/MiddleSection/DefectRateDisplay/TotalDefectParent/TotalDefect/HintParent" unique_id=122075146]
 custom_minimum_size = Vector2(118.51, 24.015)
@@ -1349,13 +1215,6 @@ theme_override_font_sizes/font_size = 18
 text = "failure chance
 "
 
-[node name="HintPic1" type="AnimatedSprite2D" parent="Content/MiddleSection/DefectRateDisplay/TotalDefectParent/TotalDefect/HintParent/DefectRateHint/LeftHint" unique_id=1808689833]
-texture_filter = 1
-position = Vector2(-176, 32)
-sprite_frames = SubResource("SpriteFrames_keru6")
-autoplay = "default"
-frame_progress = 0.51905596
-
 [node name="HintPic2" type="TextureRect" parent="Content/MiddleSection/DefectRateDisplay/TotalDefectParent/TotalDefect/HintParent/DefectRateHint/LeftHint" unique_id=1169821235]
 texture_filter = 1
 layout_mode = 0
@@ -1364,6 +1223,18 @@ offset_top = 144.0
 offset_right = -112.0
 offset_bottom = 200.0
 texture = ExtResource("33_ec6v4")
+
+[node name="HintPic1" type="TextureRect" parent="Content/MiddleSection/DefectRateDisplay/TotalDefectParent/TotalDefect/HintParent/DefectRateHint/LeftHint" unique_id=755101154]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -5.9030004
+anchor_top = 0.1
+anchor_right = -2.8030002
+anchor_bottom = 1.5000001
+offset_left = -0.014389038
+offset_right = -0.014389038
+texture = SubResource("AnimatedTexture_nl3ep")
 
 [node name="RightHint" type="Control" parent="Content/MiddleSection/DefectRateDisplay/TotalDefectParent/TotalDefect/HintParent/DefectRateHint" unique_id=3140334]
 anchors_preset = 0
@@ -1812,6 +1683,7 @@ custom_minimum_size = Vector2(190, 50)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
+script = ExtResource("79_w8xy4")
 
 [node name="PanelContainer" type="PanelContainer" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/AverageLifespan" unique_id=1440940055]
 layout_mode = 1
@@ -1820,10 +1692,12 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_od26o")
 
 [node name="Content" type="HBoxContainer" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/AverageLifespan/PanelContainer" unique_id=1753466164]
 layout_mode = 2
+mouse_filter = 2
 
 [node name="AverageLifespanSymbol" type="TextureRect" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/AverageLifespan/PanelContainer/Content" unique_id=2101621779]
 texture_filter = 1
@@ -1850,80 +1724,102 @@ theme_override_font_sizes/font_size = 20
 text = "3"
 vertical_alignment = 1
 
-[node name="DetectRect" type="ColorRect" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/AverageLifespan/PanelContainer" unique_id=2102438258]
-layout_mode = 2
-color = Color(1, 1, 1, 0)
-
-[node name="LifespanHint" type="Control" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/AverageLifespan" unique_id=557812473]
+[node name="BorderParent" type="Control" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/AverageLifespan/PanelContainer" unique_id=523781830]
 visible = false
-anchors_preset = 0
-offset_left = 63.0
-offset_top = -163.0
-offset_right = 103.0
-offset_bottom = -123.0
+layout_mode = 2
 mouse_filter = 2
 
-[node name="BG" type="ColorRect" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/AverageLifespan/LifespanHint" unique_id=1715071663]
-layout_mode = 0
-offset_left = -47.0
-offset_top = 10.0
-offset_right = 193.0
-offset_bottom = 157.0
+[node name="ColorRect" type="ColorRect" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/AverageLifespan/PanelContainer/BorderParent" unique_id=1006258097]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.006
+anchor_top = -0.020000001
+anchor_bottom = 1.0200001
+offset_left = 0.06923008
+mouse_filter = 2
+
+[node name="ColorRect4" type="ColorRect" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/AverageLifespan/PanelContainer/BorderParent" unique_id=356120336]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = -0.020000001
+anchor_right = 1.0040001
+offset_right = 0.08215332
+mouse_filter = 2
+
+[node name="ColorRect2" type="ColorRect" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/AverageLifespan/PanelContainer/BorderParent" unique_id=240709132]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.9990001
+anchor_top = -0.020000001
+anchor_right = 1.0040001
+anchor_bottom = 1.0200001
+offset_left = -0.026824951
+offset_right = 0.08215332
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ColorRect5" type="ColorRect" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/AverageLifespan/PanelContainer/BorderParent" unique_id=1442905023]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 1.0
+anchor_right = 0.9990001
+anchor_bottom = 1.0200001
+offset_right = -0.026824951
+mouse_filter = 2
+
+[node name="HintParent" type="Control" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/AverageLifespan" unique_id=322798139]
+visible = false
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+grow_horizontal = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, -5)
+mouse_filter = 2
+
+[node name="LifespanHint" type="Control" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/AverageLifespan/HintParent" unique_id=557812473]
+custom_minimum_size = Vector2(240, 147)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -120.0
+offset_top = -147.0
+offset_right = 120.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+
+[node name="BG" type="ColorRect" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/AverageLifespan/HintParent/LifespanHint" unique_id=1715071663]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 mouse_filter = 2
 color = Color(0, 0, 0, 0.80784315)
 
-[node name="FakeBorder" type="Control" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/AverageLifespan/LifespanHint" unique_id=2013914681]
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
+[node name="Labels" type="Control" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/AverageLifespan/HintParent/LifespanHint" unique_id=124220458]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 mouse_filter = 2
 
-[node name="ColorRect" type="ColorRect" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/AverageLifespan/LifespanHint/FakeBorder" unique_id=520554415]
-layout_mode = 0
-offset_left = -47.0
-offset_top = 157.0
-offset_right = -46.0
-offset_bottom = 213.0
-mouse_filter = 2
-
-[node name="ColorRect4" type="ColorRect" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/AverageLifespan/LifespanHint/FakeBorder" unique_id=644699477]
-layout_mode = 0
-offset_left = -47.0
-offset_top = 213.0
-offset_right = 154.0
-offset_bottom = 214.0
-mouse_filter = 2
-
-[node name="ColorRect2" type="ColorRect" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/AverageLifespan/LifespanHint/FakeBorder" unique_id=944753116]
-layout_mode = 0
-offset_left = 153.0
-offset_top = 157.0
-offset_right = 154.0
-offset_bottom = 213.0
-mouse_filter = 2
-
-[node name="ColorRect5" type="ColorRect" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/AverageLifespan/LifespanHint/FakeBorder" unique_id=139659990]
-layout_mode = 0
-offset_left = -47.0
-offset_top = 157.0
-offset_right = 154.0
-offset_bottom = 158.0
-mouse_filter = 2
-
-[node name="Labels" type="Control" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/AverageLifespan/LifespanHint" unique_id=124220458]
-anchors_preset = 0
-offset_left = 8.0
-offset_top = -67.0
-offset_right = 48.0
-offset_bottom = -27.0
-
-[node name="HintLabel" type="Label" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/AverageLifespan/LifespanHint/Labels" unique_id=140979347]
+[node name="HintLabel" type="Label" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/AverageLifespan/HintParent/LifespanHint/Labels" unique_id=140979347]
 texture_filter = 1
 layout_mode = 0
-offset_left = -50.0
-offset_top = 85.0
-offset_right = 158.0
-offset_bottom = 206.0
+offset_left = 6.0
+offset_top = 12.0
+offset_right = 235.0
+offset_bottom = 208.0
 theme_override_constants/line_spacing = 4
 theme_override_fonts/font = ExtResource("2_5m33n")
 theme_override_font_sizes/font_size = 18
@@ -1936,13 +1832,13 @@ failure chance at some stations
  
 "
 
-[node name="LifespanLabel" type="Label" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/AverageLifespan/LifespanHint/Labels" unique_id=789438542]
+[node name="LifespanLabel" type="Label" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/AverageLifespan/HintParent/LifespanHint/Labels" unique_id=789438542]
 texture_filter = 1
 layout_mode = 0
-offset_left = -50.0
-offset_top = 85.0
-offset_right = 158.0
-offset_bottom = 206.0
+offset_left = 6.0
+offset_top = 12.0
+offset_right = 214.0
+offset_bottom = 133.0
 theme_override_colors/font_color = Color(1, 1, 0, 1)
 theme_override_constants/line_spacing = 4
 theme_override_fonts/font = ExtResource("2_5m33n")
@@ -1952,13 +1848,13 @@ text = "Lifespan :
  
 "
 
-[node name="FailureChanceLabel" type="Label" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/AverageLifespan/LifespanHint/Labels" unique_id=1047172130]
+[node name="FailureChanceLabel" type="Label" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/AverageLifespan/HintParent/LifespanHint/Labels" unique_id=1047172130]
 texture_filter = 1
 layout_mode = 0
-offset_left = -50.0
-offset_top = 185.0
-offset_right = 158.0
-offset_bottom = 306.0
+offset_left = 6.0
+offset_top = 112.0
+offset_right = 214.0
+offset_bottom = 233.0
 theme_override_colors/font_color = Color(1, 0, 0, 1)
 theme_override_constants/line_spacing = 4
 theme_override_fonts/font = ExtResource("2_5m33n")
@@ -1973,6 +1869,7 @@ custom_minimum_size = Vector2(178.205, 50)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
+script = ExtResource("80_3mo4c")
 
 [node name="PanelContainer" type="PanelContainer" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/BloodType" unique_id=1970486686]
 layout_mode = 1
@@ -1981,10 +1878,12 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_od26o")
 
 [node name="Content" type="HBoxContainer" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/BloodType/PanelContainer" unique_id=1564039232]
 layout_mode = 2
+mouse_filter = 2
 
 [node name="BloodTypeSymbol" type="TextureRect" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/BloodType/PanelContainer/Content" unique_id=2005301718]
 texture_filter = 1
@@ -2011,1396 +1910,106 @@ theme_override_font_sizes/font_size = 20
 text = "none"
 vertical_alignment = 1
 
-[node name="DetectRect" type="ColorRect" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/BloodType/PanelContainer" unique_id=1467772353]
+[node name="BorderParent" type="Control" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/BloodType/PanelContainer" unique_id=623736589]
+visible = false
 layout_mode = 2
-color = Color(1, 1, 1, 0)
-
-[node name="LifespanHint" type="Control" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/BloodType" unique_id=675964755]
-visible = false
-anchors_preset = 0
-offset_left = 63.0
-offset_top = -163.0
-offset_right = 103.0
-offset_bottom = -123.0
 mouse_filter = 2
 
-[node name="BG" type="ColorRect" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/BloodType/LifespanHint" unique_id=1107808884]
-layout_mode = 0
-offset_left = -47.0
-offset_top = 10.0
-offset_right = 193.0
-offset_bottom = 157.0
+[node name="ColorRect" type="ColorRect" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/BloodType/PanelContainer/BorderParent" unique_id=1323355144]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.006
+anchor_top = -0.020000001
+anchor_bottom = 1.0200001
+offset_left = 0.06923008
+mouse_filter = 2
+
+[node name="ColorRect4" type="ColorRect" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/BloodType/PanelContainer/BorderParent" unique_id=449210733]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = -0.020000001
+anchor_right = 1.0040001
+offset_right = 0.08215332
+mouse_filter = 2
+
+[node name="ColorRect2" type="ColorRect" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/BloodType/PanelContainer/BorderParent" unique_id=1724087932]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.9990001
+anchor_top = -0.020000001
+anchor_right = 1.0040001
+anchor_bottom = 1.0200001
+offset_left = -0.026824951
+offset_right = 0.08215332
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ColorRect5" type="ColorRect" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/BloodType/PanelContainer/BorderParent" unique_id=734228554]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 1.0
+anchor_right = 0.9990001
+anchor_bottom = 1.0200001
+offset_right = -0.026824951
+mouse_filter = 2
+
+[node name="HintParent" type="Control" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/BloodType" unique_id=357333014]
+visible = false
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+grow_horizontal = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, -3)
+mouse_filter = 2
+
+[node name="BloodTypeHint" type="Control" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/BloodType/HintParent" unique_id=675964755]
+custom_minimum_size = Vector2(184, 41)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -92.0
+offset_top = -41.0
+offset_right = 92.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+
+[node name="BG" type="ColorRect" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/BloodType/HintParent/BloodTypeHint" unique_id=1107808884]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 mouse_filter = 2
 color = Color(0, 0, 0, 0.80784315)
 
-[node name="FakeBorder" type="Control" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/BloodType/LifespanHint" unique_id=623736589]
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
+[node name="Labels" type="Control" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/BloodType/HintParent/BloodTypeHint" unique_id=249909868]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 mouse_filter = 2
 
-[node name="ColorRect" type="ColorRect" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/BloodType/LifespanHint/FakeBorder" unique_id=1323355144]
-layout_mode = 0
-offset_left = -47.0
-offset_top = 157.0
-offset_right = -46.0
-offset_bottom = 213.0
-mouse_filter = 2
-
-[node name="ColorRect4" type="ColorRect" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/BloodType/LifespanHint/FakeBorder" unique_id=449210733]
-layout_mode = 0
-offset_left = -47.0
-offset_top = 213.0
-offset_right = 154.0
-offset_bottom = 214.0
-mouse_filter = 2
-
-[node name="ColorRect2" type="ColorRect" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/BloodType/LifespanHint/FakeBorder" unique_id=1724087932]
-layout_mode = 0
-offset_left = 153.0
-offset_top = 157.0
-offset_right = 154.0
-offset_bottom = 213.0
-mouse_filter = 2
-
-[node name="ColorRect5" type="ColorRect" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/BloodType/LifespanHint/FakeBorder" unique_id=734228554]
-layout_mode = 0
-offset_left = -47.0
-offset_top = 157.0
-offset_right = 154.0
-offset_bottom = 158.0
-mouse_filter = 2
-
-[node name="Labels" type="Control" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/BloodType/LifespanHint" unique_id=249909868]
-anchors_preset = 0
-offset_left = 8.0
-offset_top = -67.0
-offset_right = 48.0
-offset_bottom = -27.0
-
-[node name="HintLabel" type="Label" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/BloodType/LifespanHint/Labels" unique_id=1220579857]
+[node name="HintLabel" type="Label" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/BloodType/HintParent/BloodTypeHint/Labels" unique_id=1220579857]
 texture_filter = 1
-layout_mode = 0
-offset_left = -50.0
-offset_top = 85.0
-offset_right = 158.0
-offset_bottom = 206.0
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 theme_override_constants/line_spacing = 4
 theme_override_fonts/font = ExtResource("2_5m33n")
 theme_override_font_sizes/font_size = 18
-text = "Lifespan : Every turn a cell 
-losses a life till it dies. 
-
-This also effects the cells 
-failure chance at some stations
-
- 
-"
-
-[node name="LifespanLabel" type="Label" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/BloodType/LifespanHint/Labels" unique_id=1697037436]
-texture_filter = 1
-layout_mode = 0
-offset_left = -50.0
-offset_top = 85.0
-offset_right = 158.0
-offset_bottom = 206.0
-theme_override_colors/font_color = Color(1, 1, 0, 1)
-theme_override_constants/line_spacing = 4
-theme_override_fonts/font = ExtResource("2_5m33n")
-theme_override_font_sizes/font_size = 18
-text = "Lifespan : 
-
- 
-"
-
-[node name="FailureChanceLabel" type="Label" parent="Content/RightSection/PropetyInfo/MarginContainer/VBoxContainer/BloodType/LifespanHint/Labels" unique_id=466830457]
-texture_filter = 1
-layout_mode = 0
-offset_left = -50.0
-offset_top = 185.0
-offset_right = 158.0
-offset_bottom = 306.0
-theme_override_colors/font_color = Color(1, 0, 0, 1)
-theme_override_constants/line_spacing = 4
-theme_override_fonts/font = ExtResource("2_5m33n")
-theme_override_font_sizes/font_size = 18
-text = "failure chance
-
- 
-"
-
-[node name="DeleteMeLater" type="Control" parent="." unique_id=2008915941]
-anchors_preset = 0
-offset_left = -1352.0
-offset_top = 48.0
-offset_right = -1312.0
-offset_bottom = 88.0
-
-[node name="PrisGenerator" type="Control" parent="DeleteMeLater" unique_id=1335643188]
-visible = false
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-
-[node name="Backgrounds" type="Control" parent="DeleteMeLater/PrisGenerator" unique_id=1399620238]
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-metadata/_edit_lock_ = true
-
-[node name="HeaderBG" type="ColorRect" parent="DeleteMeLater/PrisGenerator/Backgrounds" unique_id=1711674898]
-layout_mode = 0
-offset_left = 384.0
-offset_right = 832.0
-offset_bottom = 32.0
-color = Color(0.21568628, 0.007843138, 0, 1)
-
-[node name="FrameBG" type="ColorRect" parent="DeleteMeLater/PrisGenerator/Backgrounds" unique_id=1598063959]
-layout_mode = 0
-offset_left = 384.0
-offset_right = 392.0
-offset_bottom = 288.0
-color = Color(0.24, 0.008000007, 0, 1)
-
-[node name="FrameBG2" type="ColorRect" parent="DeleteMeLater/PrisGenerator/Backgrounds" unique_id=1664519215]
-layout_mode = 0
-offset_left = 824.0
-offset_top = 8.0
-offset_right = 832.0
-offset_bottom = 288.0
-color = Color(0.24, 0.008000007, 0, 1)
-
-[node name="HeaderBG2" type="ColorRect" parent="DeleteMeLater/PrisGenerator/Backgrounds" unique_id=266629351]
-layout_mode = 0
-offset_left = 384.0
-offset_right = 832.0
-offset_bottom = 32.0
-color = Color(0.34, 0.0408, 0.0408, 1)
-
-[node name="ContentBG" type="ColorRect" parent="DeleteMeLater/PrisGenerator/Backgrounds" unique_id=471268288]
-layout_mode = 0
-offset_left = 392.0
-offset_top = 32.0
-offset_right = 824.0
-offset_bottom = 272.0
-color = Color(0.14, 0.0070000016, 0, 1)
-
-[node name="ContentBG2" type="TextureRect" parent="DeleteMeLater/PrisGenerator/Backgrounds" unique_id=524679147]
-modulate = Color(1, 0, 0, 1)
-texture_filter = 1
-layout_mode = 0
-offset_left = 392.0
-offset_top = 32.0
-offset_right = 824.0
-offset_bottom = 272.0
-texture = ExtResource("16_maaqw")
-
-[node name="Header" type="Control" parent="DeleteMeLater/PrisGenerator" unique_id=1526905659]
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-
-[node name="HeaderLabel" type="Label" parent="DeleteMeLater/PrisGenerator/Header" unique_id=1250371203]
-texture_filter = 1
-layout_mode = 0
-offset_left = 360.0
-offset_top = -3.0
-offset_right = 613.0
-offset_bottom = 37.0
-theme_override_fonts/font = ExtResource("2_5m33n")
-theme_override_font_sizes/font_size = 20
-text = "Example Cell Generator"
+text = "Not Implemented Yet"
 horizontal_alignment = 1
 vertical_alignment = 1
-metadata/_edit_lock_ = true
-
-[node name="PlaybackBtn" type="Control" parent="DeleteMeLater/PrisGenerator/Header" unique_id=1928313560]
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-script = ExtResource("18_cpxox")
-
-[node name="HoverRect" type="ColorRect" parent="DeleteMeLater/PrisGenerator/Header/PlaybackBtn" unique_id=1482067255]
-visible = false
-texture_filter = 1
-layout_mode = 0
-offset_left = 801.0
-offset_top = 4.0
-offset_right = 831.0
-offset_bottom = 35.249996
-scale = Vector2(0.8, 0.8)
-mouse_filter = 2
-
-[node name="BG" type="ColorRect" parent="DeleteMeLater/PrisGenerator/Header/PlaybackBtn" unique_id=311410345]
-layout_mode = 0
-offset_left = 802.0
-offset_top = 5.0
-offset_right = 824.0
-offset_bottom = 28.0
-color = Color(0.14117648, 0.007843138, 0, 1)
-
-[node name="BtnTextureRect" type="TextureRect" parent="DeleteMeLater/PrisGenerator/Header/PlaybackBtn" unique_id=1701188918]
-texture_filter = 1
-layout_mode = 0
-offset_left = 804.0
-offset_top = 8.0
-offset_right = 826.5
-offset_bottom = 30.499996
-scale = Vector2(0.8, 0.8)
-mouse_filter = 0
-texture = ExtResource("18_p8mme")
-
-[node name="AdvanceLightSprite" type="AnimatedSprite2D" parent="DeleteMeLater/PrisGenerator/Header" unique_id=610715816]
-texture_filter = 1
-position = Vector2(778, 16)
-sprite_frames = SubResource("SpriteFrames_qa1qv")
-animation = &"Default"
-
-[node name="PrisonerExample" type="Control" parent="DeleteMeLater/PrisGenerator" unique_id=1189273039]
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-
-[node name="Strength" type="Control" parent="DeleteMeLater/PrisGenerator/PrisonerExample" unique_id=576981912]
-anchors_preset = 0
-offset_left = 480.0
-offset_top = -48.0
-offset_right = 520.0
-offset_bottom = -8.0
-
-[node name="Bar" type="Sprite2D" parent="DeleteMeLater/PrisGenerator/PrisonerExample/Strength" unique_id=1350074266]
-texture_filter = 1
-material = SubResource("ShaderMaterial_o3brn")
-position = Vector2(127.99999, 120)
-scale = Vector2(1.2903225, 0.74999976)
-texture = ExtResource("2_jcdp0")
-
-[node name="DefectBar" type="Sprite2D" parent="DeleteMeLater/PrisGenerator/PrisonerExample/Strength" unique_id=316537783]
-texture_filter = 1
-material = SubResource("ShaderMaterial_f0sis")
-position = Vector2(127.99999, 142)
-scale = Vector2(1.2903225, 0.17499985)
-texture = ExtResource("3_lnr22")
-
-[node name="StatTypeLabel" type="Label" parent="DeleteMeLater/PrisGenerator/PrisonerExample/Strength" unique_id=1664521901]
-texture_filter = 1
-layout_mode = 0
-offset_left = -72.0
-offset_top = 79.0
-offset_right = 112.0
-offset_bottom = 103.0
-theme_override_fonts/font = ExtResource("3_o3brn")
-theme_override_font_sizes/font_size = 14
-text = "Strength"
-vertical_alignment = 2
-
-[node name="Disabled" type="Control" parent="DeleteMeLater/PrisGenerator/PrisonerExample/Strength" unique_id=2106770132]
-visible = false
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-
-[node name="DisabledBG" type="ColorRect" parent="DeleteMeLater/PrisGenerator/PrisonerExample/Strength/Disabled" unique_id=711787276]
-layout_mode = 0
-offset_left = -72.0
-offset_top = 104.0
-offset_right = 328.0
-offset_bottom = 145.0
-color = Color(0.21, 0.21, 0.21, 1)
-
-[node name="DisabledLabel" type="Label" parent="DeleteMeLater/PrisGenerator/PrisonerExample/Strength/Disabled" unique_id=133442518]
-texture_filter = 1
-layout_mode = 0
-offset_left = -72.0
-offset_top = 104.0
-offset_right = 328.0
-offset_bottom = 144.0
-theme_override_colors/font_color = Color(1, 0, 0, 1)
-theme_override_fonts/font = ExtResource("3_o3brn")
-theme_override_font_sizes/font_size = 20
-text = "Off"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="Intelligence" type="Control" parent="DeleteMeLater/PrisGenerator/PrisonerExample" unique_id=1483716142]
-anchors_preset = 0
-offset_left = 480.0
-offset_top = 32.0
-offset_right = 520.0
-offset_bottom = 72.0
-
-[node name="Bar" type="Sprite2D" parent="DeleteMeLater/PrisGenerator/PrisonerExample/Intelligence" unique_id=782145339]
-texture_filter = 1
-material = SubResource("ShaderMaterial_o3brn")
-position = Vector2(127.99999, 120)
-scale = Vector2(1.2903225, 0.74999976)
-texture = ExtResource("2_jcdp0")
-
-[node name="DefectBar" type="Sprite2D" parent="DeleteMeLater/PrisGenerator/PrisonerExample/Intelligence" unique_id=2073912716]
-texture_filter = 1
-material = SubResource("ShaderMaterial_f0sis")
-position = Vector2(127.99999, 142)
-scale = Vector2(1.2903225, 0.17499985)
-texture = ExtResource("3_lnr22")
-
-[node name="StatTypeLabel" type="Label" parent="DeleteMeLater/PrisGenerator/PrisonerExample/Intelligence" unique_id=1283456982]
-texture_filter = 1
-layout_mode = 0
-offset_left = -72.0
-offset_top = 79.0
-offset_right = 112.0
-offset_bottom = 103.0
-theme_override_fonts/font = ExtResource("3_o3brn")
-theme_override_font_sizes/font_size = 14
-text = "Intelligence"
-vertical_alignment = 2
-
-[node name="Disabled" type="Control" parent="DeleteMeLater/PrisGenerator/PrisonerExample/Intelligence" unique_id=403055249]
-visible = false
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-
-[node name="DisabledBG" type="ColorRect" parent="DeleteMeLater/PrisGenerator/PrisonerExample/Intelligence/Disabled" unique_id=1881818083]
-layout_mode = 0
-offset_left = -72.0
-offset_top = 104.0
-offset_right = 328.0
-offset_bottom = 145.0
-color = Color(0.21, 0.21, 0.21, 1)
-
-[node name="DisabledLabel" type="Label" parent="DeleteMeLater/PrisGenerator/PrisonerExample/Intelligence/Disabled" unique_id=1556177405]
-texture_filter = 1
-layout_mode = 0
-offset_left = -72.0
-offset_top = 104.0
-offset_right = 328.0
-offset_bottom = 144.0
-theme_override_colors/font_color = Color(1, 0, 0, 1)
-theme_override_fonts/font = ExtResource("3_o3brn")
-theme_override_font_sizes/font_size = 20
-text = "Off"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="Community" type="Control" parent="DeleteMeLater/PrisGenerator/PrisonerExample" unique_id=1030652206]
-anchors_preset = 0
-offset_left = 480.0
-offset_top = 112.0
-offset_right = 520.0
-offset_bottom = 152.0
-
-[node name="Bar" type="Sprite2D" parent="DeleteMeLater/PrisGenerator/PrisonerExample/Community" unique_id=1099166839]
-texture_filter = 1
-material = SubResource("ShaderMaterial_o3brn")
-position = Vector2(127.99999, 119)
-scale = Vector2(1.2903225, 0.74999976)
-texture = ExtResource("2_jcdp0")
-
-[node name="DefectBar" type="Sprite2D" parent="DeleteMeLater/PrisGenerator/PrisonerExample/Community" unique_id=1746365198]
-texture_filter = 1
-material = SubResource("ShaderMaterial_f0sis")
-position = Vector2(127.99999, 142)
-scale = Vector2(1.2903225, 0.17499985)
-texture = ExtResource("3_lnr22")
-
-[node name="StatTypeLabel" type="Label" parent="DeleteMeLater/PrisGenerator/PrisonerExample/Community" unique_id=804518546]
-texture_filter = 1
-layout_mode = 0
-offset_left = -72.0
-offset_top = 77.0
-offset_right = 112.0
-offset_bottom = 101.0
-theme_override_fonts/font = ExtResource("3_o3brn")
-theme_override_font_sizes/font_size = 14
-text = "Community"
-vertical_alignment = 2
-
-[node name="Disabled" type="Control" parent="DeleteMeLater/PrisGenerator/PrisonerExample/Community" unique_id=1424393436]
-visible = false
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-
-[node name="DisabledBG" type="ColorRect" parent="DeleteMeLater/PrisGenerator/PrisonerExample/Community/Disabled" unique_id=28559548]
-layout_mode = 0
-offset_left = -72.0
-offset_top = 104.0
-offset_right = 328.0
-offset_bottom = 145.0
-color = Color(0.21, 0.21, 0.21, 1)
-
-[node name="DisabledLabel" type="Label" parent="DeleteMeLater/PrisGenerator/PrisonerExample/Community/Disabled" unique_id=1069110923]
-texture_filter = 1
-layout_mode = 0
-offset_left = -72.0
-offset_top = 104.0
-offset_right = 328.0
-offset_bottom = 144.0
-theme_override_colors/font_color = Color(1, 0, 0, 1)
-theme_override_fonts/font = ExtResource("3_o3brn")
-theme_override_font_sizes/font_size = 20
-text = "Off"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="DebugStatDataLabels" type="Control" parent="DeleteMeLater/PrisGenerator/PrisonerExample" unique_id=453898362]
-anchors_preset = 0
-offset_left = -1.0
-offset_right = 39.0
-offset_bottom = 40.0
-
-[node name="StrengthLabel" type="Label" parent="DeleteMeLater/PrisGenerator/PrisonerExample/DebugStatDataLabels" unique_id=1268021135]
-layout_mode = 0
-offset_left = 413.0
-offset_top = 60.0
-offset_right = 805.0
-offset_bottom = 83.0
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_outline_color = Color(0.66, 0.046199996, 0.056429844, 1)
-text = "Under"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="IntelligenceLabel" type="Label" parent="DeleteMeLater/PrisGenerator/PrisonerExample/DebugStatDataLabels" unique_id=36837028]
-layout_mode = 0
-offset_left = 413.0
-offset_top = 144.0
-offset_right = 805.0
-offset_bottom = 167.0
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_outline_color = Color(0.66, 0.046199996, 0.056429844, 1)
-text = "Under"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="CommunityLabel" type="Label" parent="DeleteMeLater/PrisGenerator/PrisonerExample/DebugStatDataLabels" unique_id=1316494649]
-layout_mode = 0
-offset_left = 413.0
-offset_top = 224.0
-offset_right = 805.0
-offset_bottom = 247.0
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_colors/font_outline_color = Color(0.66, 0.046199996, 0.056429844, 1)
-text = "Under"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="Loading" type="Control" parent="DeleteMeLater/PrisGenerator" unique_id=1204631780]
-visible = false
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-
-[node name="LoadingSpinner" type="AnimatedSprite2D" parent="DeleteMeLater/PrisGenerator/Loading" unique_id=501211017]
-texture_filter = 1
-position = Vector2(607, 138)
-sprite_frames = SubResource("SpriteFrames_cpxox")
-autoplay = "default"
-frame_progress = 0.1961864
-speed_scale = 2.0
-
-[node name="HeaderLabel" type="Label" parent="DeleteMeLater/PrisGenerator/Loading" unique_id=1951249697]
-texture_filter = 1
-layout_mode = 0
-offset_left = 489.0
-offset_top = 201.0
-offset_right = 742.0
-offset_bottom = 241.0
-theme_override_fonts/font = ExtResource("2_5m33n")
-theme_override_font_sizes/font_size = 20
-text = "Loading..."
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="ExampleOutcomesLabel" type="Label" parent="DeleteMeLater/PrisGenerator" unique_id=146878888]
-visible = false
-layout_mode = 0
-offset_left = 384.0
-offset_right = 832.0
-offset_bottom = 48.0
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_constants/line_spacing = 0
-theme_override_constants/paragraph_spacing = 0
-theme_override_constants/shadow_offset_y = 2
-theme_override_fonts/font = ExtResource("2_5m33n")
-theme_override_font_sizes/font_size = 40
-text = "Example Outcomes"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="DefectRateDisplay" type="Control" parent="DeleteMeLater" unique_id=1373679382]
-visible = false
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-
-[node name="FrameBG3" type="ColorRect" parent="DeleteMeLater/DefectRateDisplay" unique_id=831163375]
-layout_mode = 0
-offset_left = 384.0
-offset_top = 272.0
-offset_right = 832.0
-offset_bottom = 392.0
-mouse_filter = 2
-color = Color(0.21568628, 0.007843138, 0, 1)
-
-[node name="TotalDefectRate" type="Control" parent="DeleteMeLater/DefectRateDisplay" unique_id=972055911]
-anchors_preset = 0
-offset_left = 456.0
-offset_top = 37.0
-offset_right = 496.0
-offset_bottom = 77.0
-
-[node name="BG" type="ColorRect" parent="DeleteMeLater/DefectRateDisplay/TotalDefectRate" unique_id=744123767]
-layout_mode = 0
-offset_left = 80.0
-offset_top = 240.0
-offset_right = 224.0
-offset_bottom = 296.0
-mouse_filter = 2
-color = Color(0.14117648, 0.007843138, 0, 1)
-
-[node name="DefectRateSymbol" type="TextureRect" parent="DeleteMeLater/DefectRateDisplay/TotalDefectRate" unique_id=509929909]
-modulate = Color(1, 0.050000012, 0, 1)
-texture_filter = 1
-layout_mode = 0
-offset_left = 111.0
-offset_top = 259.0
-offset_right = 145.0
-offset_bottom = 294.0
-pivot_offset_ratio = Vector2(0.5, 0.5)
-mouse_filter = 2
-texture = SubResource("CompressedTexture2D_66hxf")
-
-[node name="DeathRatePercantLabel" type="Label" parent="DeleteMeLater/DefectRateDisplay/TotalDefectRate" unique_id=1137429308]
-texture_filter = 1
-layout_mode = 0
-offset_left = 148.0
-offset_top = 256.0
-offset_right = 202.0
-offset_bottom = 291.0
-scale = Vector2(1, 1.2800024)
-theme_override_colors/font_color = Color(0.6745098, 0.03529412, 0.023529412, 1)
-theme_override_fonts/font = ExtResource("2_5m33n")
-theme_override_font_sizes/font_size = 26
-text = "50%"
-vertical_alignment = 1
-
-[node name="DeathRatePercantLabel2" type="Label" parent="DeleteMeLater/DefectRateDisplay/TotalDefectRate" unique_id=871337984]
-texture_filter = 1
-layout_mode = 0
-offset_left = -81.0
-offset_top = 240.0
-offset_right = 364.0
-offset_bottom = 277.49997
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_fonts/font = ExtResource("2_5m33n")
-theme_override_font_sizes/font_size = 18
-text = "    Total Defect Rate :"
-horizontal_alignment = 1
-
-[node name="DetectHintRect" type="ColorRect" parent="DeleteMeLater/DefectRateDisplay/TotalDefectRate" unique_id=345676861 node_paths=PackedStringArray("hint_parent")]
-layout_mode = 0
-offset_left = 80.0
-offset_top = 240.0
-offset_right = 224.0
-offset_bottom = 296.0
-focus_neighbor_left = NodePath(".")
-focus_neighbor_top = NodePath("../../../PrisGenerator/Header/PlaybackBtn/BtnTextureRect")
-focus_neighbor_right = NodePath("../../../PropertyInfo/BloodType/BloodTypeHintRect")
-color = Color(1, 1, 1, 0)
-script = ExtResource("27_6kinb")
-hint_parent = NodePath("../DefectRateHint")
-
-[node name="DefectRateHint" type="Control" parent="DeleteMeLater/DefectRateDisplay/TotalDefectRate" unique_id=469952899]
-visible = false
-anchors_preset = 0
-offset_left = 45.0
-offset_top = 81.0
-offset_right = 85.0
-offset_bottom = 121.0
-mouse_filter = 2
-
-[node name="LeftHint" type="Control" parent="DeleteMeLater/DefectRateDisplay/TotalDefectRate/DefectRateHint" unique_id=780637952]
-anchors_preset = 0
-offset_left = -5.0
-offset_top = -46.0
-offset_right = 35.0
-offset_bottom = -6.0
-
-[node name="BG" type="ColorRect" parent="DeleteMeLater/DefectRateDisplay/TotalDefectRate/DefectRateHint/LeftHint" unique_id=1279124760]
-layout_mode = 0
-offset_left = -117.0
-offset_top = -46.0
-offset_right = 99.0
-offset_bottom = 202.0
-mouse_filter = 2
-color = Color(0, 0, 0, 0.9019608)
-
-[node name="HintLabel" type="Label" parent="DeleteMeLater/DefectRateDisplay/TotalDefectRate/DefectRateHint/LeftHint" unique_id=1664317094]
-texture_filter = 1
-layout_mode = 0
-offset_left = -109.0
-offset_top = -38.0
-offset_right = 118.0
-offset_bottom = 358.0
-theme_override_constants/line_spacing = -3
-theme_override_fonts/font = ExtResource("2_5m33n")
-theme_override_font_sizes/font_size = 18
-text = "Defect : 
-
-when a stat's defect 
-reaches the max value
-the cell transforms.
-
-defect contributes to 
-failure chance at some 
-stations
-
-Each defect point 
-subtracts one clean point. 
-when contributing to goal
-
-"
-
-[node name="DefectLabel" type="Label" parent="DeleteMeLater/DefectRateDisplay/TotalDefectRate/DefectRateHint/LeftHint" unique_id=413412560]
-texture_filter = 1
-layout_mode = 0
-offset_left = -109.0
-offset_top = -38.0
-offset_right = 118.0
-offset_bottom = 358.0
-theme_override_colors/font_color = Color(0.99607843, 0, 0, 1)
-theme_override_constants/line_spacing = -6
-theme_override_fonts/font = ExtResource("2_5m33n")
-theme_override_font_sizes/font_size = 18
-text = "Defect : 
-
-"
-
-[node name="FailureChanceLabel" type="Label" parent="DeleteMeLater/DefectRateDisplay/TotalDefectRate/DefectRateHint/LeftHint" unique_id=750779916]
-texture_filter = 1
-layout_mode = 0
-offset_left = -109.0
-offset_top = 88.0
-offset_right = 118.0
-offset_bottom = 484.0
-theme_override_colors/font_color = Color(0.99607843, 0, 0, 1)
-theme_override_constants/line_spacing = -6
-theme_override_fonts/font = ExtResource("2_5m33n")
-theme_override_font_sizes/font_size = 18
-text = "failure chance
-"
-
-[node name="HintPic1" type="AnimatedSprite2D" parent="DeleteMeLater/DefectRateDisplay/TotalDefectRate/DefectRateHint/LeftHint" unique_id=761141989]
-texture_filter = 1
-position = Vector2(-176, 32)
-sprite_frames = SubResource("SpriteFrames_keru6")
-autoplay = "default"
-frame_progress = 0.51905596
-
-[node name="HintPic2" type="TextureRect" parent="DeleteMeLater/DefectRateDisplay/TotalDefectRate/DefectRateHint/LeftHint" unique_id=2002670784]
-texture_filter = 1
-layout_mode = 0
-offset_left = -232.0
-offset_top = 144.0
-offset_right = -112.0
-offset_bottom = 200.0
-texture = ExtResource("33_ec6v4")
-
-[node name="RightHint" type="Control" parent="DeleteMeLater/DefectRateDisplay/TotalDefectRate/DefectRateHint" unique_id=1305194015]
-anchors_preset = 0
-offset_left = -69.0
-offset_top = -46.0
-offset_right = -29.0
-offset_bottom = -6.0
-
-[node name="BG" type="ColorRect" parent="DeleteMeLater/DefectRateDisplay/TotalDefectRate/DefectRateHint/RightHint" unique_id=1578316783]
-layout_mode = 0
-offset_left = 179.0
-offset_top = -46.0
-offset_right = 399.0
-offset_bottom = 200.0
-mouse_filter = 2
-color = Color(0, 0, 0, 0.8784314)
-
-[node name="HintLabel" type="Label" parent="DeleteMeLater/DefectRateDisplay/TotalDefectRate/DefectRateHint/RightHint" unique_id=936167594]
-texture_filter = 1
-layout_mode = 0
-offset_left = 184.0
-offset_top = -46.0
-offset_right = 384.0
-offset_bottom = 200.0
-theme_override_constants/line_spacing = -3
-theme_override_fonts/font = ExtResource("2_5m33n")
-theme_override_font_sizes/font_size = 18
-text = "Defect Rate :
-
-Each prisoner stat has 
-its own defect rate. 
-
-The higher the rate, 
-more likely the defect value 
-is to exceed its clean value.
-
-
-
-
-"
-
-[node name="HintLabel2" type="Label" parent="DeleteMeLater/DefectRateDisplay/TotalDefectRate/DefectRateHint/RightHint" unique_id=2021681830]
-texture_filter = 1
-layout_mode = 0
-offset_left = 184.0
-offset_top = -46.0
-offset_right = 384.0
-offset_bottom = 200.0
-theme_override_colors/font_color = Color(1, 0, 0, 1)
-theme_override_constants/line_spacing = -3
-theme_override_fonts/font = ExtResource("2_5m33n")
-theme_override_font_sizes/font_size = 18
-text = "Defect Rate :
-
-
-
-
-"
-
-[node name="ColorRect" type="TextureRect" parent="DeleteMeLater/DefectRateDisplay/TotalDefectRate/DefectRateHint/RightHint" unique_id=1332500509]
-texture_filter = 1
-layout_mode = 0
-offset_left = 184.0
-offset_top = 112.0
-offset_right = 392.0
-offset_bottom = 192.0
-texture = ExtResource("32_jcnst")
-
-[node name="FakeBorder" type="Control" parent="DeleteMeLater/DefectRateDisplay/TotalDefectRate/DefectRateHint" unique_id=508620516]
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-mouse_filter = 2
-
-[node name="ColorRect" type="ColorRect" parent="DeleteMeLater/DefectRateDisplay/TotalDefectRate/DefectRateHint/FakeBorder" unique_id=571493586]
-layout_mode = 0
-offset_left = 35.0
-offset_top = 159.0
-offset_right = 36.0
-offset_bottom = 215.0
-mouse_filter = 2
-
-[node name="ColorRect4" type="ColorRect" parent="DeleteMeLater/DefectRateDisplay/TotalDefectRate/DefectRateHint/FakeBorder" unique_id=154085919]
-layout_mode = 0
-offset_left = 36.0
-offset_top = 214.0
-offset_right = 179.0
-offset_bottom = 215.0
-mouse_filter = 2
-
-[node name="ColorRect2" type="ColorRect" parent="DeleteMeLater/DefectRateDisplay/TotalDefectRate/DefectRateHint/FakeBorder" unique_id=1007030974]
-layout_mode = 0
-offset_left = 178.0
-offset_top = 158.0
-offset_right = 179.0
-offset_bottom = 214.0
-mouse_filter = 2
-
-[node name="ColorRect5" type="ColorRect" parent="DeleteMeLater/DefectRateDisplay/TotalDefectRate/DefectRateHint/FakeBorder" unique_id=1702051655]
-layout_mode = 0
-offset_left = 36.0
-offset_top = 158.0
-offset_right = 179.0
-offset_bottom = 159.0
-mouse_filter = 2
-
-[node name="StrengthDefectRate" type="Control" parent="DeleteMeLater/DefectRateDisplay" unique_id=824191593]
-anchors_preset = 0
-offset_top = 16.0
-offset_right = 40.0
-offset_bottom = 56.0
-mouse_filter = 2
-
-[node name="StatTypeLabel" type="Label" parent="DeleteMeLater/DefectRateDisplay/StrengthDefectRate" unique_id=1727126640]
-texture_filter = 1
-layout_mode = 0
-offset_left = 435.0
-offset_top = 312.0
-offset_right = 619.0
-offset_bottom = 336.0
-theme_override_fonts/font = ExtResource("3_o3brn")
-theme_override_font_sizes/font_size = 8
-text = "Str."
-horizontal_alignment = 1
-vertical_alignment = 2
-
-[node name="DefectRateSymbol" type="TextureRect" parent="DeleteMeLater/DefectRateDisplay/StrengthDefectRate" unique_id=1869438760]
-modulate = Color(1, 0.17254902, 0.12941177, 1)
-texture_filter = 1
-layout_mode = 0
-offset_left = 488.0
-offset_top = 334.0
-offset_right = 520.0
-offset_bottom = 366.0
-mouse_filter = 2
-texture = ExtResource("22_s3kq4")
-
-[node name="DeathRatePercantLabel" type="Label" parent="DeleteMeLater/DefectRateDisplay/StrengthDefectRate" unique_id=1751017551]
-texture_filter = 1
-layout_mode = 0
-offset_left = 523.0
-offset_top = 328.0
-offset_right = 577.0
-offset_bottom = 363.0
-scale = Vector2(1, 1.2800024)
-theme_override_fonts/font = ExtResource("2_5m33n")
-theme_override_font_sizes/font_size = 18
-text = "50%"
-vertical_alignment = 1
-
-[node name="IntelligenceDefectRate" type="Control" parent="DeleteMeLater/DefectRateDisplay" unique_id=740122156]
-anchors_preset = 0
-offset_left = 86.0
-offset_top = 16.0
-offset_right = 126.0
-offset_bottom = 56.0
-mouse_filter = 2
-
-[node name="StatTypeLabel" type="Label" parent="DeleteMeLater/DefectRateDisplay/IntelligenceDefectRate" unique_id=1751993399]
-texture_filter = 1
-layout_mode = 0
-offset_left = 432.0
-offset_top = 312.0
-offset_right = 616.0
-offset_bottom = 336.0
-theme_override_fonts/font = ExtResource("3_o3brn")
-theme_override_font_sizes/font_size = 8
-text = "Int."
-horizontal_alignment = 1
-vertical_alignment = 2
-
-[node name="DefectRateSymbol" type="TextureRect" parent="DeleteMeLater/DefectRateDisplay/IntelligenceDefectRate" unique_id=1310921203]
-modulate = Color(1, 0.17254902, 0.12941177, 1)
-texture_filter = 1
-layout_mode = 0
-offset_left = 488.0
-offset_top = 334.0
-offset_right = 520.0
-offset_bottom = 366.0
-mouse_filter = 2
-texture = ExtResource("22_s3kq4")
-
-[node name="DeathRatePercantLabel" type="Label" parent="DeleteMeLater/DefectRateDisplay/IntelligenceDefectRate" unique_id=2013991222]
-texture_filter = 1
-layout_mode = 0
-offset_left = 523.0
-offset_top = 328.0
-offset_right = 577.0
-offset_bottom = 363.0
-scale = Vector2(1, 1.2800024)
-theme_override_fonts/font = ExtResource("2_5m33n")
-theme_override_font_sizes/font_size = 18
-text = "50%"
-vertical_alignment = 1
-
-[node name="CommunityDefectRate" type="Control" parent="DeleteMeLater/DefectRateDisplay" unique_id=519751125]
-anchors_preset = 0
-offset_left = 168.0
-offset_top = 16.0
-offset_right = 208.0
-offset_bottom = 56.0
-mouse_filter = 2
-
-[node name="StatTypeLabel" type="Label" parent="DeleteMeLater/DefectRateDisplay/CommunityDefectRate" unique_id=1745432365]
-texture_filter = 1
-layout_mode = 0
-offset_left = 432.0
-offset_top = 312.0
-offset_right = 616.0
-offset_bottom = 336.0
-theme_override_fonts/font = ExtResource("3_o3brn")
-theme_override_font_sizes/font_size = 8
-text = "Com."
-horizontal_alignment = 1
-vertical_alignment = 2
-
-[node name="DefectRateSymbol" type="TextureRect" parent="DeleteMeLater/DefectRateDisplay/CommunityDefectRate" unique_id=1564928996]
-modulate = Color(1, 0.17254902, 0.12941177, 1)
-texture_filter = 1
-layout_mode = 0
-offset_left = 488.0
-offset_top = 334.0
-offset_right = 520.0
-offset_bottom = 366.0
-mouse_filter = 2
-texture = ExtResource("22_s3kq4")
-
-[node name="DeathRatePercantLabel" type="Label" parent="DeleteMeLater/DefectRateDisplay/CommunityDefectRate" unique_id=1242345857]
-texture_filter = 1
-layout_mode = 0
-offset_left = 523.0
-offset_top = 328.0
-offset_right = 577.0
-offset_bottom = 363.0
-scale = Vector2(1, 1.2800024)
-theme_override_fonts/font = ExtResource("2_5m33n")
-theme_override_font_sizes/font_size = 18
-text = "50%"
-vertical_alignment = 1
-
-[node name="PropertyInfo" type="Control" parent="DeleteMeLater" unique_id=32122734]
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-
-[node name="FrameBG3" type="ColorRect" parent="DeleteMeLater/PropertyInfo" unique_id=430690898]
-layout_mode = 0
-offset_left = 832.0
-offset_top = 224.0
-offset_right = 1216.0
-offset_bottom = 384.0
-mouse_filter = 2
-color = Color(0.19050702, 0.0062047835, 6.016344e-09, 1)
-
-[node name="AverageLifespan" type="Control" parent="DeleteMeLater/PropertyInfo" unique_id=1715499805]
-anchors_preset = 0
-offset_left = 832.0
-offset_top = 238.0
-offset_right = 872.0
-offset_bottom = 278.0
-
-[node name="BG" type="ColorRect" parent="DeleteMeLater/PropertyInfo/AverageLifespan" unique_id=1077116288]
-layout_mode = 0
-offset_left = 17.0
-offset_top = -6.0
-offset_right = 217.0
-offset_bottom = 50.0
-mouse_filter = 2
-color = Color(0.14117648, 0.007843138, 0, 1)
-
-[node name="AverageLifespanSymbol" type="TextureRect" parent="DeleteMeLater/PropertyInfo/AverageLifespan" unique_id=1481023625]
-texture_filter = 1
-layout_mode = 0
-offset_left = 15.0
-offset_top = 3.0
-offset_right = 55.0
-offset_bottom = 43.0
-mouse_filter = 2
-texture = ExtResource("31_tm4pn")
-
-[node name="HeaderLabel" type="Label" parent="DeleteMeLater/PropertyInfo/AverageLifespan" unique_id=880108539]
-texture_filter = 1
-layout_mode = 0
-offset_left = 57.0
-offset_top = -6.0
-offset_right = 196.0
-offset_bottom = 42.0
-scale = Vector2(1, 1.2800024)
-theme_override_fonts/font = ExtResource("2_5m33n")
-theme_override_font_sizes/font_size = 18
-text = "Average Lifespan :"
-vertical_alignment = 1
-
-[node name="AverageLifspanLabel" type="Label" parent="DeleteMeLater/PropertyInfo/AverageLifespan" unique_id=1281108147]
-texture_filter = 1
-layout_mode = 0
-offset_left = 198.0
-offset_top = 7.0
-offset_right = 208.0
-offset_bottom = 36.0
-scale = Vector2(1, 1.2800024)
-theme_override_fonts/font = ExtResource("2_5m33n")
-theme_override_font_sizes/font_size = 20
-text = "3"
-vertical_alignment = 1
-
-[node name="LifespanHintRect" type="ColorRect" parent="DeleteMeLater/PropertyInfo/AverageLifespan" unique_id=763149375 node_paths=PackedStringArray("hint_parent")]
-layout_mode = 0
-offset_left = 18.0
-offset_top = -5.0
-offset_right = 215.0
-offset_bottom = 50.0
-focus_neighbor_left = NodePath("../../../DefectRateDisplay/TotalDefectRate/DetectHintRect")
-focus_neighbor_top = NodePath("../../../PrisGenerator/Header/PlaybackBtn/BtnTextureRect")
-focus_neighbor_right = NodePath(".")
-focus_neighbor_bottom = NodePath("../../BloodType/BloodTypeHintRect")
-color = Color(1, 1, 1, 0)
-script = ExtResource("27_6kinb")
-hint_parent = NodePath("../LifespanHint")
-
-[node name="LifespanHint" type="Control" parent="DeleteMeLater/PropertyInfo/AverageLifespan" unique_id=1710670471]
-visible = false
-anchors_preset = 0
-offset_left = 63.0
-offset_top = -163.0
-offset_right = 103.0
-offset_bottom = -123.0
-mouse_filter = 2
-
-[node name="BG" type="ColorRect" parent="DeleteMeLater/PropertyInfo/AverageLifespan/LifespanHint" unique_id=178962644]
-layout_mode = 0
-offset_left = -47.0
-offset_top = 10.0
-offset_right = 193.0
-offset_bottom = 157.0
-mouse_filter = 2
-color = Color(0, 0, 0, 0.80784315)
-
-[node name="FakeBorder" type="Control" parent="DeleteMeLater/PropertyInfo/AverageLifespan/LifespanHint" unique_id=1177796855]
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-mouse_filter = 2
-
-[node name="ColorRect" type="ColorRect" parent="DeleteMeLater/PropertyInfo/AverageLifespan/LifespanHint/FakeBorder" unique_id=942486815]
-layout_mode = 0
-offset_left = -47.0
-offset_top = 157.0
-offset_right = -46.0
-offset_bottom = 213.0
-mouse_filter = 2
-
-[node name="ColorRect4" type="ColorRect" parent="DeleteMeLater/PropertyInfo/AverageLifespan/LifespanHint/FakeBorder" unique_id=589356449]
-layout_mode = 0
-offset_left = -47.0
-offset_top = 213.0
-offset_right = 154.0
-offset_bottom = 214.0
-mouse_filter = 2
-
-[node name="ColorRect2" type="ColorRect" parent="DeleteMeLater/PropertyInfo/AverageLifespan/LifespanHint/FakeBorder" unique_id=1893434028]
-layout_mode = 0
-offset_left = 153.0
-offset_top = 157.0
-offset_right = 154.0
-offset_bottom = 213.0
-mouse_filter = 2
-
-[node name="ColorRect5" type="ColorRect" parent="DeleteMeLater/PropertyInfo/AverageLifespan/LifespanHint/FakeBorder" unique_id=1102533239]
-layout_mode = 0
-offset_left = -47.0
-offset_top = 157.0
-offset_right = 154.0
-offset_bottom = 158.0
-mouse_filter = 2
-
-[node name="Labels" type="Control" parent="DeleteMeLater/PropertyInfo/AverageLifespan/LifespanHint" unique_id=1895214229]
-anchors_preset = 0
-offset_left = 8.0
-offset_top = -67.0
-offset_right = 48.0
-offset_bottom = -27.0
-
-[node name="HintLabel" type="Label" parent="DeleteMeLater/PropertyInfo/AverageLifespan/LifespanHint/Labels" unique_id=801339851]
-texture_filter = 1
-layout_mode = 0
-offset_left = -50.0
-offset_top = 85.0
-offset_right = 158.0
-offset_bottom = 206.0
-theme_override_constants/line_spacing = 4
-theme_override_fonts/font = ExtResource("2_5m33n")
-theme_override_font_sizes/font_size = 18
-text = "Lifespan : Every turn a cell 
-losses a life till it dies. 
-
-This also effects the cells 
-failure chance at some stations
-
- 
-"
-
-[node name="LifespanLabel" type="Label" parent="DeleteMeLater/PropertyInfo/AverageLifespan/LifespanHint/Labels" unique_id=1602324181]
-texture_filter = 1
-layout_mode = 0
-offset_left = -50.0
-offset_top = 85.0
-offset_right = 158.0
-offset_bottom = 206.0
-theme_override_colors/font_color = Color(1, 1, 0, 1)
-theme_override_constants/line_spacing = 4
-theme_override_fonts/font = ExtResource("2_5m33n")
-theme_override_font_sizes/font_size = 18
-text = "Lifespan : 
-
- 
-"
-
-[node name="FailureChanceLabel" type="Label" parent="DeleteMeLater/PropertyInfo/AverageLifespan/LifespanHint/Labels" unique_id=1871990853]
-texture_filter = 1
-layout_mode = 0
-offset_left = -50.0
-offset_top = 185.0
-offset_right = 158.0
-offset_bottom = 306.0
-theme_override_colors/font_color = Color(1, 0, 0, 1)
-theme_override_constants/line_spacing = 4
-theme_override_fonts/font = ExtResource("2_5m33n")
-theme_override_font_sizes/font_size = 18
-text = "failure chance
-
- 
-"
-
-[node name="BloodType" type="Control" parent="DeleteMeLater/PropertyInfo" unique_id=1399120681]
-anchors_preset = 0
-offset_left = 833.0
-offset_top = 304.0
-offset_right = 873.0
-offset_bottom = 344.0
-
-[node name="BG" type="ColorRect" parent="DeleteMeLater/PropertyInfo/BloodType" unique_id=1776787519]
-layout_mode = 0
-offset_left = 17.0
-offset_top = -6.0
-offset_right = 192.0
-offset_bottom = 50.0
-mouse_filter = 2
-color = Color(0.14117648, 0.007843138, 0, 1)
-
-[node name="BloodtypeSymbol" type="TextureRect" parent="DeleteMeLater/PropertyInfo/BloodType" unique_id=1575200998]
-texture_filter = 1
-layout_mode = 0
-offset_left = 20.0
-offset_top = 7.0
-offset_right = 56.0
-offset_bottom = 40.0
-mouse_filter = 2
-texture = ExtResource("32_kqe5o")
-expand_mode = 1
-
-[node name="HeaderLabel" type="Label" parent="DeleteMeLater/PropertyInfo/BloodType" unique_id=965859485]
-texture_filter = 1
-layout_mode = 0
-offset_left = 57.0
-offset_top = -6.0
-offset_right = 196.0
-offset_bottom = 42.0
-scale = Vector2(1, 1.2800024)
-theme_override_fonts/font = ExtResource("2_5m33n")
-theme_override_font_sizes/font_size = 18
-text = "Bloodtype :"
-vertical_alignment = 1
-
-[node name="BloodTypeLabel" type="Label" parent="DeleteMeLater/PropertyInfo/BloodType" unique_id=1727936026]
-texture_filter = 1
-layout_mode = 0
-offset_left = 145.0
-offset_top = 6.0
-offset_right = 194.0
-offset_bottom = 35.0
-scale = Vector2(1, 1.2800024)
-theme_override_fonts/font = ExtResource("2_5m33n")
-theme_override_font_sizes/font_size = 20
-text = "None"
-vertical_alignment = 1
-
-[node name="BloodTypeHintRect" type="ColorRect" parent="DeleteMeLater/PropertyInfo/BloodType" unique_id=387694770 node_paths=PackedStringArray("hint_parent")]
-layout_mode = 0
-offset_left = 18.0
-offset_top = -5.0
-offset_right = 192.0
-offset_bottom = 50.0
-focus_neighbor_left = NodePath("../../../DefectRateDisplay/TotalDefectRate/DetectHintRect")
-focus_neighbor_top = NodePath("../../AverageLifespan/LifespanHintRect")
-focus_neighbor_right = NodePath(".")
-color = Color(1, 1, 1, 0)
-script = ExtResource("27_6kinb")
-hint_parent = NodePath("../BloodTypeHint")
-
-[node name="BloodTypeHint" type="Control" parent="DeleteMeLater/PropertyInfo/BloodType" unique_id=1718362459]
-visible = false
-anchors_preset = 0
-offset_left = 63.0
-offset_top = -163.0
-offset_right = 103.0
-offset_bottom = -123.0
-mouse_filter = 2
-
-[node name="BG" type="ColorRect" parent="DeleteMeLater/PropertyInfo/BloodType/BloodTypeHint" unique_id=1577225770]
-layout_mode = 0
-offset_left = -47.0
-offset_top = 10.0
-offset_right = 193.0
-offset_bottom = 157.0
-mouse_filter = 2
-color = Color(0, 0, 0, 0.80784315)
-
-[node name="FakeBorder" type="Control" parent="DeleteMeLater/PropertyInfo/BloodType/BloodTypeHint" unique_id=160487215]
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-mouse_filter = 2
-
-[node name="ColorRect" type="ColorRect" parent="DeleteMeLater/PropertyInfo/BloodType/BloodTypeHint/FakeBorder" unique_id=1027577428]
-layout_mode = 0
-offset_left = -47.0
-offset_top = 157.0
-offset_right = -46.0
-offset_bottom = 213.0
-mouse_filter = 2
-
-[node name="ColorRect4" type="ColorRect" parent="DeleteMeLater/PropertyInfo/BloodType/BloodTypeHint/FakeBorder" unique_id=638486776]
-layout_mode = 0
-offset_left = -47.0
-offset_top = 213.0
-offset_right = 129.0
-offset_bottom = 214.0
-mouse_filter = 2
-
-[node name="ColorRect2" type="ColorRect" parent="DeleteMeLater/PropertyInfo/BloodType/BloodTypeHint/FakeBorder" unique_id=912199343]
-layout_mode = 0
-offset_left = 129.0
-offset_top = 157.0
-offset_right = 130.0
-offset_bottom = 214.0
-mouse_filter = 2
-
-[node name="ColorRect5" type="ColorRect" parent="DeleteMeLater/PropertyInfo/BloodType/BloodTypeHint/FakeBorder" unique_id=1241242510]
-layout_mode = 0
-offset_left = -47.0
-offset_top = 157.0
-offset_right = 129.0
-offset_bottom = 158.0
-mouse_filter = 2
-
-[node name="Labels" type="Control" parent="DeleteMeLater/PropertyInfo/BloodType/BloodTypeHint" unique_id=262530402]
-anchors_preset = 0
-offset_left = 8.0
-offset_top = -67.0
-offset_right = 48.0
-offset_bottom = -27.0
-
-[node name="HintLabel" type="Label" parent="DeleteMeLater/PropertyInfo/BloodType/BloodTypeHint/Labels" unique_id=210942064]
-texture_filter = 1
-layout_mode = 0
-offset_left = -50.0
-offset_top = 85.0
-offset_right = 158.0
-offset_bottom = 206.0
-theme_override_constants/line_spacing = 4
-theme_override_fonts/font = ExtResource("2_5m33n")
-theme_override_font_sizes/font_size = 18
-text = "Not implented yet..."
-
-[node name="PrisPicks" type="Control" parent="DeleteMeLater" unique_id=2123468993]
-visible = false
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-
-[node name="FrameBG3" type="ColorRect" parent="DeleteMeLater/PrisPicks" unique_id=1416968599]
-layout_mode = 0
-offset_left = 832.0
-offset_right = 1216.0
-offset_bottom = 224.0
-mouse_filter = 2
-color = Color(0.21568628, 0.007843138, 0, 1)
-
-[node name="PicksLabels" type="Control" parent="DeleteMeLater/PrisPicks" unique_id=2056115442]
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-
-[node name="InBatchLabel" type="Label" parent="DeleteMeLater/PrisPicks/PicksLabels" unique_id=717262784]
-texture_filter = 1
-layout_mode = 0
-offset_left = 848.0
-offset_top = 16.0
-offset_right = 1018.0
-offset_bottom = 40.0
-theme_override_colors/font_color = Color(1, 0, 0, 1)
-theme_override_fonts/font = ExtResource("2_5m33n")
-theme_override_font_sizes/font_size = 18
-text = "Prisoners In Batch : 4"
-vertical_alignment = 1
-
-[node name="PicksLabel" type="Label" parent="DeleteMeLater/PrisPicks/PicksLabels" unique_id=579900716]
-texture_filter = 1
-layout_mode = 0
-offset_left = 848.0
-offset_top = 40.0
-offset_right = 984.0
-offset_bottom = 64.0
-theme_override_colors/font_color = Color(0.8745098, 0.44313726, 0.14901961, 1)
-theme_override_fonts/font = ExtResource("2_5m33n")
-theme_override_font_sizes/font_size = 18
-text = "Available to Pick : 2"
-vertical_alignment = 1
-
-[node name="PrisonerBackground" type="TextureRect" parent="DeleteMeLater/PrisPicks" unique_id=1938827959]
-texture_filter = 1
-layout_mode = 0
-offset_left = 832.0
-offset_top = 66.0
-offset_right = 1216.0
-offset_bottom = 218.0
-texture = ExtResource("26_5bd5b")
-
-[node name="PrisonerSprites" type="Control" parent="DeleteMeLater/PrisPicks" unique_id=1557959458]
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-
-[node name="Prisoner1" type="Sprite2D" parent="DeleteMeLater/PrisPicks/PrisonerSprites" unique_id=640541036]
-texture_filter = 1
-material = SubResource("ShaderMaterial_qa1qv")
-position = Vector2(892.2, 143.8)
-scale = Vector2(0.8, 0.8)
-texture = ExtResource("28_0wore")
-
-[node name="Prisoner2" type="Sprite2D" parent="DeleteMeLater/PrisPicks/PrisonerSprites" unique_id=1181110658]
-texture_filter = 1
-material = SubResource("ShaderMaterial_qa1qv")
-position = Vector2(980.2, 143.8)
-scale = Vector2(0.8, 0.8)
-texture = ExtResource("28_0wore")
-
-[node name="Prisoner3" type="Sprite2D" parent="DeleteMeLater/PrisPicks/PrisonerSprites" unique_id=374571157]
-texture_filter = 1
-material = SubResource("ShaderMaterial_qa1qv")
-position = Vector2(1068.2, 143.8)
-scale = Vector2(0.8, 0.8)
-texture = ExtResource("28_0wore")
-
-[node name="Prisoner4" type="Sprite2D" parent="DeleteMeLater/PrisPicks/PrisonerSprites" unique_id=524648120]
-texture_filter = 1
-material = SubResource("ShaderMaterial_qa1qv")
-position = Vector2(1156.2, 143.8)
-scale = Vector2(0.8, 0.8)
-texture = ExtResource("28_0wore")
-
-[node name="PickSymbolSprites" type="Control" parent="DeleteMeLater/PrisPicks" unique_id=641243404]
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-
-[node name="PickSymbol1" type="Sprite2D" parent="DeleteMeLater/PrisPicks/PickSymbolSprites" unique_id=1738106049]
-texture_filter = 1
-material = SubResource("ShaderMaterial_0wore")
-position = Vector2(893, 97)
-texture = ExtResource("29_qls8a")
-
-[node name="PickSymbol2" type="Sprite2D" parent="DeleteMeLater/PrisPicks/PickSymbolSprites" unique_id=1248760187]
-texture_filter = 1
-material = SubResource("ShaderMaterial_0wore")
-position = Vector2(980, 97)
-texture = ExtResource("29_qls8a")
-
-[node name="PickSymbol3" type="Sprite2D" parent="DeleteMeLater/PrisPicks/PickSymbolSprites" unique_id=597509687]
-texture_filter = 1
-material = SubResource("ShaderMaterial_0wore")
-position = Vector2(1068, 97)
-texture = ExtResource("29_qls8a")
-
-[node name="PickSymbol4" type="Sprite2D" parent="DeleteMeLater/PrisPicks/PickSymbolSprites" unique_id=1927957135]
-texture_filter = 1
-material = SubResource("ShaderMaterial_0wore")
-position = Vector2(1157, 97)
-texture = ExtResource("29_qls8a")
-
-[node name="ColorRect" type="ColorRect" parent="." unique_id=1998814998]
-layout_mode = 0
-offset_left = -735.0
-offset_top = 233.0
-offset_right = -679.0
-offset_bottom = 385.0

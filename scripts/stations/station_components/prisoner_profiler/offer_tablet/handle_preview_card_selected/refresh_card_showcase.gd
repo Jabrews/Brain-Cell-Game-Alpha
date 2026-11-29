@@ -1,15 +1,14 @@
 extends Node
 
 # visual components
-@onready var hint_select_card_label : Label = $"../../../../OfferUi/OfferBody/CardShowcase/HintSelectCardLabel"
+@onready var hint_select_card_label : Label =$"../../../../OfferUi/Content/OfferBody/CardShowcase/HintSelectCardLabel"
 # components
-@onready var card_showcase_parent : Control = $"../../../../OfferUi/OfferBody/CardShowcase/CardShowcaseParent"
+@onready var card_showcase_parent : Control =$"../../../../OfferUi/Content/OfferBody/CardShowcase/CardShowcaseParent"
 
 
 func _refresh(selected_card_index : int) : 
 	
 	var card_showcases : Array[Node]= card_showcase_parent.get_children()
-	
 	
 	for card_showcase in card_showcases :
 		card_showcase._stop()

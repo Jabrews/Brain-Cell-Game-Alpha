@@ -1,22 +1,28 @@
 extends Node
 
-@onready var prisoner_sprites: Array[Sprite2D] = [
-	$"../../PrisPicks/PrisonerSprites/Prisoner1",
-	$"../../PrisPicks/PrisonerSprites/Prisoner2",
-	$"../../PrisPicks/PrisonerSprites/Prisoner3",
-	$"../../PrisPicks/PrisonerSprites/Prisoner4"
+@onready var prisoner_parents : Array[VBoxContainer] = [
+	$"../../Content/RightSection/PrisonerPicks/Control/MarginContainer/Content/Prisoners/PrisonersContainer/MarginContainer/HBoxContainer/Prisoner1", 
+	$"../../Content/RightSection/PrisonerPicks/Control/MarginContainer/Content/Prisoners/PrisonersContainer/MarginContainer/HBoxContainer/Prisoner2", 
+	$"../../Content/RightSection/PrisonerPicks/Control/MarginContainer/Content/Prisoners/PrisonersContainer/MarginContainer/HBoxContainer/Prisoner3", 
+	$"../../Content/RightSection/PrisonerPicks/Control/MarginContainer/Content/Prisoners/PrisonersContainer/MarginContainer/HBoxContainer/Prisoner4"
 ]
 
-@onready var pick_symbol_sprites: Array[Sprite2D] = [
-	$"../../PrisPicks/PickSymbolSprites/PickSymbol1",
-	$"../../PrisPicks/PickSymbolSprites/PickSymbol2",
-	$"../../PrisPicks/PickSymbolSprites/PickSymbol3",
-	$"../../PrisPicks/PickSymbolSprites/PickSymbol4"
+@onready var prisoner_rects : Array[TextureRect] = [
+	$"../../Content/RightSection/PrisonerPicks/Control/MarginContainer/Content/Prisoners/PrisonersContainer/MarginContainer/HBoxContainer/Prisoner1/Prisoner1", 
+	$"../../Content/RightSection/PrisonerPicks/Control/MarginContainer/Content/Prisoners/PrisonersContainer/MarginContainer/HBoxContainer/Prisoner2/Prisoner1", 
+	$"../../Content/RightSection/PrisonerPicks/Control/MarginContainer/Content/Prisoners/PrisonersContainer/MarginContainer/HBoxContainer/Prisoner3/Prisoner1", 
+	$"../../Content/RightSection/PrisonerPicks/Control/MarginContainer/Content/Prisoners/PrisonersContainer/MarginContainer/HBoxContainer/Prisoner4/Prisoner1"
 ]
 
-@onready var in_batch_label: Label = $"../../PrisPicks/PicksLabels/InBatchLabel"
-@onready var pick_label: Label = $"../../PrisPicks/PicksLabels/PicksLabel"
+@onready var pick_symbol_rects: Array[TextureRect] = [
+	$"../../Content/RightSection/PrisonerPicks/Control/MarginContainer/Content/Prisoners/PrisonersContainer/MarginContainer/HBoxContainer/Prisoner1/PickSymbol1",
+	$"../../Content/RightSection/PrisonerPicks/Control/MarginContainer/Content/Prisoners/PrisonersContainer/MarginContainer/HBoxContainer/Prisoner2/PickSymbol1", 
+	$"../../Content/RightSection/PrisonerPicks/Control/MarginContainer/Content/Prisoners/PrisonersContainer/MarginContainer/HBoxContainer/Prisoner3/PickSymbol1", 
+	$"../../Content/RightSection/PrisonerPicks/Control/MarginContainer/Content/Prisoners/PrisonersContainer/MarginContainer/HBoxContainer/Prisoner4/PickSymbol1"
+]
 
+@onready var in_batch_label: Label = $"../../Content/RightSection/PrisonerPicks/Control/MarginContainer/Content/InBatchLabel"
+@onready var pick_label: Label =$"../../Content/RightSection/PrisonerPicks/Control/MarginContainer/Content/PicksLabel"
 
 func _display(prisoner_card: PrisonerOfferCard) -> void:
 	if prisoner_card == null:
@@ -29,8 +35,8 @@ func _display(prisoner_card: PrisonerOfferCard) -> void:
 	in_batch_label.text = "Prisoners In Batch: %d" % batch_count
 	pick_label.text = "Available to Pick: %d" % pick_count
 
-	for i in range(prisoner_sprites.size()):
-		prisoner_sprites[i].visible = i < batch_count
+	for i in range(prisoner_parents.size()):
+		prisoner_parents[i].visible = i < batch_count
 
-	for i in range(pick_symbol_sprites.size()):
-		pick_symbol_sprites[i].visible = i < pick_count
+		pick_symbol_rects[i].visible = true
+		pick_symbol_rects[i].modulate.a = 1.0 if i < pick_count else 0.1

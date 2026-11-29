@@ -1,37 +1,37 @@
 extends Node
 
-@onready var clean_bars: Array[Sprite2D] = [
-	$"../../../PrisGenerator/PrisonerExample/Strength/Bar",
-	$"../../../PrisGenerator/PrisonerExample/Intelligence/Bar",
-	$"../../../PrisGenerator/PrisonerExample/Community/Bar"
+@onready var clean_bars: Array[TextureRect] = [
+	$"../../../Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats/Strength/Core/Bar",
+	$"../../../Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats/Intelligence/Core/Bar",
+	$"../../../Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats/Community/Core/Bar",
 ]
 
-@onready var defect_bars: Array[Sprite2D] = [
-	$"../../../PrisGenerator/PrisonerExample/Strength/DefectBar",
-	$"../../../PrisGenerator/PrisonerExample/Intelligence/DefectBar",
-	$"../../../PrisGenerator/PrisonerExample/Community/DefectBar"
+@onready var defect_bars: Array[TextureRect] = [
+	$"../../../Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats/Strength/Core/DefectBar",
+	$"../../../Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats/Intelligence/Core/DefectBar",
+	$"../../../Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats/Community/Core/DefectBar",
 ]
 
 @onready var disabled_parents: Array[Control] = [
-	$"../../../PrisGenerator/PrisonerExample/Strength/Disabled",
-	$"../../../PrisGenerator/PrisonerExample/Intelligence/Disabled",
-	$"../../../PrisGenerator/PrisonerExample/Community/Disabled",
+	$"../../../Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats/Strength/Disabled",
+	$"../../../Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats/Intelligence/Disabled",
+	$"../../../Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/PrisonerStats/Community/Disabled",
 ]
 
 # ADMIN STUFF 
 # IGNORE
 @onready var debug_stat_data_labels : Array[Label] = [
-	$"../../../PrisGenerator/PrisonerExample/DebugStatDataLabels/StrengthLabel", 
-	$"../../../PrisGenerator/PrisonerExample/DebugStatDataLabels/IntelligenceLabel", 
-	$"../../../PrisGenerator/PrisonerExample/DebugStatDataLabels/CommunityLabel"
+	$"../../../Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/DebugStatDataLabels/PrisonerStats/Strength/Label", 
+	$"../../../Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/DebugStatDataLabels/PrisonerStats/Intelligence/Label", 
+	$"../../../Content/MiddleSection/PrisGenerator/Generator/PrisonerExample/DebugStatDataLabels/PrisonerStats/Community/Label"
 ]
 
 
 func _ready() -> void:
-	for bar: Sprite2D in clean_bars:
+	for bar: TextureRect in clean_bars:
 		bar.material = bar.material.duplicate()
 
-	for bar: Sprite2D in defect_bars:
+	for bar: TextureRect in defect_bars:
 		bar.material = bar.material.duplicate()
 
 

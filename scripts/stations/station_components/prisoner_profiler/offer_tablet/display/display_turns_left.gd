@@ -1,11 +1,11 @@
 extends Node
 
 # component parents
-@onready var default_turn_parent : Control = $"../../../OfferUi/OfferBody/TurnsLeftDisplay/DefaultTurn"
-@onready var last_turn_parent : Control = $"../../../OfferUi/OfferBody/TurnsLeftDisplay/LastTurn"
+@onready var default_turn_parent : Control = $"../../../OfferUi/Content/ExitHeader/ContentHBox/TurnsLeftDisplay/DefaultTurn"
+@onready var last_turn_parent : Control = $"../../../OfferUi/Content/ExitHeader/ContentHBox/TurnsLeftDisplay/LastTurn"
 # default turn components
-@onready var curr_turn_label : Label = $"../../../OfferUi/OfferBody/TurnsLeftDisplay/DefaultTurn/CurrTurn"
-@onready var next_turn_label : Label = $"../../../OfferUi/OfferBody/TurnsLeftDisplay/DefaultTurn/NextTurn"
+@onready var curr_turn_label : Label = $"../../../OfferUi/Content/ExitHeader/ContentHBox/TurnsLeftDisplay/DefaultTurn/DefaultHBox/CurrTurn"
+@onready var next_turn_label : Label = $"../../../OfferUi/Content/ExitHeader/ContentHBox/TurnsLeftDisplay/DefaultTurn/DefaultHBox/NextTurn"
 
 func _display() :
 	

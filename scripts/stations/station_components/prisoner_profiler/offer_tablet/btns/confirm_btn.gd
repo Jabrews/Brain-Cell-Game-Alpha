@@ -1,8 +1,8 @@
-extends ColorRect
+extends AspectRatioContainer
 
 # handle components
-@onready var handle_confirm_btn_pressed : Node = $"../../../Logic/OfferTablet/HandleConfirmBtnPressed"
-@onready var confirm_hint : Control = $"../ConfirmHint"
+@onready var handle_confirm_btn_pressed : Node = $"../../../../Logic/OfferTablet/HandleConfirmBtnPressed"
+@onready var hint_parent : Control =$HintParent
 
 var btn_active : bool = false
 
@@ -32,16 +32,16 @@ func _toggle_confirm_btn_active(toggle_value : bool) :
 func _handle_mouse_entered() :
 	hovered = true
 	scale = Vector2(1.05, 1.05)
-	color = Color.LIGHT_GRAY
+	modulate = Color.LIGHT_GRAY
 	
 	if not btn_active : 
-		confirm_hint.visible = true
+		hint_parent.visible = true
 	
 
 func _handle_mouse_exited() :
 	hovered = false
 	scale = Vector2(1.0, 1.0)
-	color = Color.WHITE
+	modulate = Color.WHITE
 	
-	confirm_hint.visible = false
+	hint_parent.visible = false
 	

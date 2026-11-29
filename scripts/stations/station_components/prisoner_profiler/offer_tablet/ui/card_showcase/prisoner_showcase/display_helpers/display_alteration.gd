@@ -1,7 +1,7 @@
 extends Node
 
-@onready var none_parent : Control = $"../../Alterations/None"
-@onready var exsplosive_parent : Control = $"../../Alterations/Exsplosive"
+@onready var none_parent : Control = $"../../Content/Alterations/None"
+@onready var exsplosive_parent : Control =$"../../Content/Alterations/Exsplosive"
 
 func _display(prisoner_card : PrisonerOfferCard) : 
 	

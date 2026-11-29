@@ -1,7 +1,7 @@
 extends Node
 
 # components
-@onready var confirm_btn : ColorRect = $"../../../../OfferUi/ConfirmFooter/ConfirmBtn"
+@onready var confirm_btn : AspectRatioContainer = $"../../../../OfferUi/Content/ConfirmFooter/ConfirmBtn"
 
 
 func _refresh(selected_card_index : int) :

@@ -16,6 +16,15 @@ func _ready() -> void:
 	await get_tree().process_frame
 	
 	toggle_ideal_stat_creator_enabled._toggle(true)
+	
+	print_debug('debug ideal stats finished early, switching to tablet')
+	
+	handle_ideal_stats_finished(
+		IdealStat.new('strength', 0.0, 100, true, 0),
+		IdealStat.new('intelligence', 0.0, 100, true, 0),
+		IdealStat.new('community', 0.0, 100, true, 0),
+	)
+	
 
 
 func handle_ideal_stats_finished(

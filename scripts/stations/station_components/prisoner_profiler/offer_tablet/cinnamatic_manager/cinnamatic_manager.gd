@@ -12,19 +12,21 @@ func _start_cinnamatic() :
 	GLPlayerState.emit_signal('toggle_freeze_player', true)
 	
 	
-	await get_tree().create_timer(component_controllers.DOOR_OPEN_BEFORE_DELAY ).timeout
+	print_debug('cinnamtic tablet debug. made every wait time / 2. makes it quicker')
+	
+	await get_tree().create_timer(component_controllers.DOOR_OPEN_BEFORE_DELAY /2).timeout
 	
 	toggle_doors_open._toggle(true)
 	
-	await get_tree().create_timer(component_controllers.DOOR_OPEN_AFTER_DELAY + component_controllers.DOOR_OPEN_DURATION ).timeout
+	await get_tree().create_timer(component_controllers.DOOR_OPEN_AFTER_DELAY + component_controllers.DOOR_OPEN_DURATION / 2).timeout
 	
 	toggle_pole_exspand._toggle(true)
 	
-	await get_tree().create_timer(component_controllers.POLE_EXSPAND_AFTER_DELAY + component_controllers.POLE_EXSPAND_DURATION).timeout
+	await get_tree().create_timer(component_controllers.POLE_EXSPAND_AFTER_DELAY + component_controllers.POLE_EXSPAND_DURATION / 2).timeout
 	
 	toggle_tablet_pole_follow._toggle(true)
 	
-	await get_tree().create_timer(0.5).timeout
+	await get_tree().create_timer(0.5 / 2).timeout
 	
 	GLHideUiBus.emit_signal("toggle_hide_ui", false)
 	GLPlayerState.emit_signal('toggle_freeze_player', false)

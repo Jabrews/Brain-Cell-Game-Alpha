@@ -2,7 +2,7 @@ extends Node
 
 # components
 @onready var handle_preview_card_selected : Node = $"../HandlePreviewCardSelected"
-@onready var preview_card_parent : Control = $"../../../OfferUi/OfferBody/PreviewCards/PreviewCardParent"
+@onready var preview_card_parent : Control = $"../../../OfferUi/Content/OfferBody/CardsParent/PreviewCards/CardHBox"
 @onready var toggle_display_offer_ui : Node = $"../ToggleDisplayOfferUi"
 # parent comp
 @onready var parent_offer_tablet : Node = $".."
@@ -13,6 +13,7 @@ extends Node
 
 	
 func _handle() -> void:
+	
 	
 	if handle_preview_card_selected.selected_card_index == -1 : 
 		GLPrisonerProfilerComponentsBus.emit_signal('play_sound', 'confirm_failed')
@@ -33,16 +34,20 @@ func _handle() -> void:
 	handle_preview_card_selected.handle(handle_preview_card_selected.selected_card_index )
 	
 	
-	var animation_completed: bool = await activate_card_animation._activate(sorted_preview_cards)
+	# TODO ADD BACK THIS CONDITONAL FOR FUNCTIONING CODE
 	
-	if animation_completed:
+	#var animation_completed: bool = await activate_card_animation._activate(sorted_preview_cards)
+	
+	#if animation_completed:
+	
+	print_debug('preventing ending animation for cards floating')
 
-		# close ui and unfreeze time / player
-		toggle_display_offer_ui._toggle(false)
-		
-		# let parent profiler proceed 
-		# HACK MUST GO AFTER TOGGLE AS CINNAMATIC HAS ITS OWN LOCK
-		parent_prisoner_profiler.handle_offer_picked(selected_offer_card)
+	# close ui and unfreeze time / player
+	toggle_display_offer_ui._toggle(false)
+	
+	# let parent profiler proceed 
+	# HACK MUST GO AFTER TOGGLE AS CINNAMATIC HAS ITS OWN LOCK
+	parent_prisoner_profiler.handle_offer_picked(selected_offer_card)
 
 	
 	

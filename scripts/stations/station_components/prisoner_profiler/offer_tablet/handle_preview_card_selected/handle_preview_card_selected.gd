@@ -3,9 +3,9 @@ extends Node
 # components
 @onready var parent_offer_tablet : Node = $".."
 @onready var preview_card_hover_parents : Array[Control] = [
-	$"../../../OfferUi/OfferBody/PreviewCardsHover/PreviewCardHover1",
-	$"../../../OfferUi/OfferBody/PreviewCardsHover/PreviewCardHover2",
-	$"../../../OfferUi/OfferBody/PreviewCardsHover/PreviewCardHover3"
+	$"../../../OfferUi/Content/OfferBody/CardsParent/PreviewCardsHover/CardHBox/PreviewCardHover1",
+	$"../../../OfferUi/Content/OfferBody/CardsParent/PreviewCardsHover/CardHBox/PreviewCardHover2", 
+	$"../../../OfferUi/Content/OfferBody/CardsParent/PreviewCardsHover/CardHBox/PreviewCardHover3"
 ]
 @onready var refresh_card_showcase : Node = $RefreshCardShowcase
 @onready var refresh_confirm_btn : Node = $RefreshConfirmBtn

@@ -1,18 +1,18 @@
-extends Node
+extends AspectRatioContainer
 
 # Components
 @onready var hover_rect: ColorRect = $HoverRect
 @onready var btn_texture_rect: TextureRect = $BtnTextureRect
-@onready var playback_btn_manager : Node =$"../../../PrisonerGeneratorManager/PlaybackBtnManager"
+@onready var playback_btn_manager : Node =$"../../../../../../../PrisonerGeneratorManager/PlaybackBtnManager"
 
 
 var hovered: bool = false
 
 func _ready() -> void:
-	btn_texture_rect.mouse_entered.connect(_handle_mouse_entered)
-	btn_texture_rect.mouse_exited.connect(_handle_mouse_exited)
-	btn_texture_rect.focus_entered.connect(_handle_mouse_entered)
-	btn_texture_rect.focus_exited.connect(_handle_mouse_exited)
+	mouse_entered.connect(_handle_mouse_entered)
+	mouse_exited.connect(_handle_mouse_exited)
+	focus_entered.connect(_handle_mouse_entered)
+	focus_exited.connect(_handle_mouse_exited)
 	
 
 func _process(_delta: float) -> void:

@@ -1,7 +1,7 @@
 extends Node
 
-@onready var new_items_possible_rect: TextureRect = $NewItemPossibleRect
-@onready var old_items_possible_rect: TextureRect = $OldItemPossibleRect
+@onready var new_items_possible_rect: TextureRect =$MarginContainer/NewItemPossibleRect
+@onready var old_items_possible_rect: TextureRect = $MarginContainer/OldItemPossibleRect
 
 var image_textures: Array[Texture2D] = [
 	preload("res://models/share_holder_offer_card/item_hidden_shot.png"),

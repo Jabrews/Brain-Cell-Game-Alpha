@@ -48,6 +48,7 @@ color = Color(0.28, 0, 0.0140000535, 1)
 
 [node name="Content" type="VBoxContainer" parent="." unique_id=232639406]
 layout_mode = 2
+mouse_filter = 2
 theme_override_constants/separation = 0
 alignment = 1
 
@@ -85,16 +86,19 @@ metadata/_edit_use_anchors_ = true
 [node name="MarginContainer" type="CenterContainer" parent="Content" unique_id=1642740804]
 layout_mode = 2
 size_flags_vertical = 3
+mouse_filter = 2
 
 [node name="Body" type="VBoxContainer" parent="Content/MarginContainer" unique_id=795941455]
 layout_mode = 2
 size_flags_vertical = 3
+mouse_filter = 2
 theme_override_constants/separation = 0
 alignment = 1
 
 [node name="TopHBox" type="HBoxContainer" parent="Content/MarginContainer/Body" unique_id=1244189576]
 layout_mode = 2
 size_flags_vertical = 3
+mouse_filter = 2
 theme_override_constants/separation = 0
 alignment = 1
 
@@ -126,6 +130,7 @@ color = Color(0.5121864, 0.09364457, 0.07563921, 1)
 
 [node name="MarginContainer" type="MarginContainer" parent="Content/MarginContainer/Body/TopHBox/ItemsPossible" unique_id=362190691]
 layout_mode = 2
+mouse_filter = 2
 theme_override_constants/margin_left = 3
 theme_override_constants/margin_top = 3
 theme_override_constants/margin_right = 3

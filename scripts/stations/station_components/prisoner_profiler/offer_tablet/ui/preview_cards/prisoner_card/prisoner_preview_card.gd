@@ -3,7 +3,7 @@ extends Control
 # components
 @onready var display_card : Node = $DisplayCard
 @onready var display_alteration : Node = $DisplayAlteration
-@onready var parent_prisoner_profiler : Node3D = $"../../../../.."
+@onready var parent_prisoner_profiler : Node3D = $"../../../../../../.."
 
 var active_prisoner_card : PrisonerOfferCard
 

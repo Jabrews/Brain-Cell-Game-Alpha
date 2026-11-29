@@ -64,6 +64,7 @@ color = Color(0.28, 0, 0.0140000535, 1)
 
 [node name="Content" type="VBoxContainer" parent="." unique_id=295734937]
 layout_mode = 2
+mouse_filter = 2
 theme_override_constants/separation = 0
 
 [node name="CardHeader" type="Control" parent="Content" unique_id=801720688]
@@ -103,6 +104,7 @@ metadata/_edit_use_anchors_ = true
 custom_minimum_size = Vector2(277, 156)
 layout_mode = 2
 size_flags_vertical = 3
+mouse_filter = 2
 
 [node name="StatDisplay" type="Control" parent="Content/Body" unique_id=271324771]
 custom_minimum_size = Vector2(180, 0)
@@ -119,6 +121,7 @@ anchor_right = 0.93333334
 anchor_bottom = 0.9166667
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
 theme_override_constants/separation = 20
 alignment = 1
 metadata/_edit_use_anchors_ = true
@@ -138,6 +141,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
 texture = ExtResource("8_v3t05")
 expand_mode = 1
 
@@ -191,6 +195,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
 texture = ExtResource("8_v3t05")
 expand_mode = 1
 
@@ -244,6 +249,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
 texture = ExtResource("8_v3t05")
 expand_mode = 1
 
@@ -286,6 +292,7 @@ vertical_alignment = 1
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.5
+mouse_filter = 2
 
 [node name="OtherInfo" type="VBoxContainer" parent="Content/Body/OtherInfoParent" unique_id=891809045]
 layout_mode = 1
@@ -298,6 +305,7 @@ grow_horizontal = 2
 grow_vertical = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.5
+mouse_filter = 2
 alignment = 1
 
 [node name="DefectRateParent" type="AspectRatioContainer" parent="Content/Body/OtherInfoParent/OtherInfo" unique_id=524949553]
@@ -306,6 +314,7 @@ custom_maximum_size = Vector2(110, 45)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 3
+mouse_filter = 2
 ratio = 2.5
 
 [node name="CardBg" type="ColorRect" parent="Content/Body/OtherInfoParent/OtherInfo/DefectRateParent" unique_id=654084348]

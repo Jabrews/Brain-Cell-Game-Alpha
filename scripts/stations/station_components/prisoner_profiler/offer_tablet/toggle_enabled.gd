@@ -5,8 +5,8 @@ extends Node
 @onready var parent_offer_tablet : Node = $".."
 @onready var tablet_interact_area : Area3D = $"../../../OfferTablet/Poles/TabletHolderPole/TabletInteractArea"
 # disable reset components
-@onready var parent_preview_cards : Control = $"../../../OfferUi/OfferBody/PreviewCards/PreviewCardParent"
-@onready var parent_showcase : Control = $"../../../OfferUi/OfferBody/CardShowcase/CardShowcaseParent"
+@onready var parent_preview_cards : Control = $"../../../OfferUi/Content/OfferBody/CardsParent/PreviewCards/CardHBox"
+@onready var parent_showcase : Control = $"../../../OfferUi/Content/OfferBody/CardShowcase/CardShowcaseParent"
 
 
 func _toggle(toggle_value : bool) :

@@ -1,8 +1,8 @@
-extends ColorRect
+extends AspectRatioContainer 
 
 # handle components
-@onready var toggle_display_offer_ui : Node = $"../../../Logic/OfferTablet/ToggleDisplayOfferUi"
-@onready var hint_parent : Control = $Hint
+@onready var toggle_display_offer_ui : Node = $"../../../../../../Logic/OfferTablet/ToggleDisplayOfferUi"
+@onready var hint_parent : Control = $HintParent
 
 
 var hovered : bool = false
@@ -17,13 +17,13 @@ func _handle_mouse_entered() :
 	hint_parent.visible = true
 	hovered = true
 	scale = Vector2(1.05, 1.05)
-	color = Color.LIGHT_GRAY
+	modulate = Color.LIGHT_GRAY
 
 func _handle_mouse_exited() :	
 	hint_parent.visible = false 
 	hovered = false
 	scale = Vector2(1.0, 1.0)
-	color = Color.WHITE
+	modulate = Color.WHITE
 	
 
 func _process(_delta: float) -> void:
